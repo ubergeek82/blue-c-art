@@ -1,22 +1,148 @@
 # Blue C Art — Thailand mural map
 
-Live site: https://ubergeek82.github.io/blue-c-art/
+**Live site:** https://ubergeek82.github.io/blue-c-art/
+**Previews of other branches:** https://ubergeek82.github.io/blue-c-art/preview/
 
-## Publishing a new version
+A single-page portfolio with an interactive map of murals across Thailand,
+plus Home Murals and Portraits galleries. It's a plain static site hosted
+free on GitHub Pages: no server, database or framework.
 
-1. Export the new self-contained HTML (e.g. `Blue_C_Art_Map_V57.html`).
-2. Build the optimized site (macOS, no installs needed):
+---
 
-   ```
-   python3 tools/build_site.py ~/Downloads/Blue_C_Art_Map_V57.html
-   ```
+## How it works
 
-   This extracts the embedded photos into `images/display/` (page-sized) and
-   `images/full/` (viewer-sized), adds lazy loading, and rewrites `index.html`.
-3. Commit and push:
+```
+ Self-contained export           tools/build_site.py             this repo (main or a branch)
+ Blue_C_Art_Map_V57.html   ──▶   splits out the photos     ──▶   index.html + images/
+ (66 MB, photos embedded)        and optimizes them                       │
+                                                                          │ git push
+                                                                          ▼
+ GitHub Pages serves      ◀──   gh-pages branch           ◀──   GitHub Action
+ the gh-pages branch            (built automatically)            .github/workflows/deploy.yml
+```
 
-   ```
-   git add -A && git commit -m "Update to V57" && git push
-   ```
+### 1. The build script turns your export into a fast website
 
-GitHub Pages redeploys within a minute or two.
+The site is designed as one self-contained HTML file, with every photo
+embedded inside it. That's convenient for editing, but it makes a 66 MB page
+that visitors must download in full before anything shows.
+`tools/build_site.py` fixes that:
+
+- **Pulls every photo out** into its own file, named by its contents, so
+  an identical photo is only stored once.
+- **Makes two sizes of each photo** using macOS's built-in `sips`:
+  - `images/display/`: up to 960px, used on the page (cards, thumbnails,
+    map popups).
+  - `images/full/`: up to 1800px, loaded only when someone opens the
+    full-screen viewer.
+- **Adds lazy loading**, so photos download only when scrolled to or
+  opened. Opening the site now downloads under 1 MB instead of 66 MB.
+- **Points the viewer at the full-size photos** and makes the map-pin
+  popups lazy as well.
+
+It prints a WARNING if a future export changes the parts of the page code it
+adjusts. The site still works if that happens, just without those
+particular optimizations.
+
+### 2. The GitHub Action publishes every branch
+
+Each push runs `.github/workflows/deploy.yml`, which copies the site into the
+`gh-pages` branch. GitHub Pages serves that branch.
+
+| You do this | You get this |
+|---|---|
+| Push to `main` | The **live site** updates at the root URL |
+| Push to any other branch, e.g. `v57-test` | A **preview** at `/preview/v57-test/` |
+| Delete a branch | Its preview is removed |
+
+Things to know:
+- Branch names become folder names in lowercase, with spaces and symbols
+  turned into dashes. `Feature/New Map` becomes `/preview/feature-new-map/`.
+- Previews are hidden from search engines. The live site isn't.
+- `/preview/` shows a list of all current previews.
+- `gh-pages` is rebuilt as a single commit on each deploy, so the repo
+  doesn't grow with every push. **Never edit `gh-pages` by hand.** It's
+  overwritten on every deploy.
+- Only site files are published. `tools/`, `.github/`, `README.md` and
+  `.gitignore` are left out.
+
+---
+
+## Everyday tasks
+
+All commands run in Terminal from the repo folder:
+
+```
+cd ~/Projects/blue-c-art
+```
+
+### Publish a new version to the live site
+
+```
+git checkout main
+python3 tools/build_site.py ~/Downloads/Blue_C_Art_Map_V57.html
+git add -A && git commit -m "Update to V57" && git push
+```
+
+### Try out a version without touching the live site
+
+```
+git checkout -b v57-test
+python3 tools/build_site.py ~/Downloads/Blue_C_Art_Map_V57.html
+git add -A && git commit -m "Try V57" && git push -u origin v57-test
+```
+
+The preview is at https://ubergeek82.github.io/blue-c-art/preview/v57-test/
+about a minute later. Push again to update it.
+
+### Make a preview live
+
+Merge the branch into `main`, then delete the branch (which removes its preview):
+
+```
+git checkout main
+git merge v57-test
+git push
+git branch -d v57-test
+git push origin --delete v57-test
+```
+
+### Throw a preview away
+
+```
+git checkout main
+git branch -D v57-test
+git push origin --delete v57-test
+```
+
+### Check on a deploy
+
+Run `gh run list`, or open the **Actions** tab on GitHub. A green tick means it
+published; Pages then takes about a minute to update. If a run fails, click
+into it to see the error.
+
+---
+
+## Repo layout
+
+| Path | What it is |
+|---|---|
+| `index.html` | The page, generated by the build script. Don't edit it directly; edit your export and rebuild. |
+| `images/display/`, `images/full/` | Optimized photos, generated by the build script. Rebuilt from scratch on each run. |
+| `tools/build_site.py` | The build script. Photo sizes and quality are set near the top. |
+| `.github/workflows/deploy.yml` | The Action that publishes `main` and the branch previews. |
+| `.nojekyll` | Tells GitHub Pages to serve files as-is. |
+
+## Settings and limits
+
+- **GitHub Pages source:** Settings → Pages → *Deploy from a branch* →
+  `gh-pages` / `(root)`. If this is changed, deploys keep running but the
+  site stops updating.
+- **Site size cap:** GitHub Pages allows about 1 GB. Each preview adds a
+  copy of the photos (about 55 MB), so roughly 15 previews fit alongside
+  the live site. Delete branches you're finished with.
+- **Repo must stay public:** free GitHub accounts can only use Pages on
+  public repositories.
+- **Map tiles and Leaflet** load from Esri and jsDelivr, so the map needs
+  those services online. Photos and project details still show if the map
+  can't load.
