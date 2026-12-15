@@ -1,0 +1,3154 @@
+{
+ "site": {
+  "name": "BLUE C ART",
+  "tagline": "Painting Phuket · Custom murals & wall art",
+  "logo": {
+   "src": "images/display/241942f9d41b28fe.webp",
+   "alt": "Blue C Art logo",
+   "w": 978,
+   "h": 1018
+  },
+  "contact": {
+   "label": "Contact Gak",
+   "phone": "090-170-7691",
+   "tel": "tel:+66901707691",
+   "line": "gak40",
+   "email": "allartphuket@gmail.com",
+   "facebook": "https://www.facebook.com/media/set/?vanity&set=a.790345462218396"
+  },
+  "intro": {
+   "eyebrow": "ART ACROSS THAILAND",
+   "title": "Explore our artwork in Thailand",
+   "text": "Explore all 42 artwork locations. Click any pin to see its project and photographs."
+  }
+ },
+ "projects": [
+  {
+   "id": "rawai",
+   "number": "01",
+   "area": "Rawai",
+   "title": "Smokin’ Barrels",
+   "subtitle": "The Factory Phuket · Whiskey & Cigar Lounge",
+   "hero": {
+    "src": "images/display/6d47f41597946e3a.jpg",
+    "alt": "Cigar portrait mural",
+    "full": "images/full/6d47f41597946e3a.jpg",
+    "thumb": "images/thumb/6d47f41597946e3a.jpg",
+    "w": 960,
+    "h": 720
+   },
+   "photos": [
+    {
+     "src": "images/display/6d47f41597946e3a.jpg",
+     "alt": "Portrait mural",
+     "full": "images/full/6d47f41597946e3a.jpg",
+     "thumb": "images/thumb/6d47f41597946e3a.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/32821ff1ebf7e5d5.jpg",
+     "alt": "Barrels mural",
+     "full": "images/full/32821ff1ebf7e5d5.jpg",
+     "thumb": "images/thumb/32821ff1ebf7e5d5.jpg",
+     "w": 960,
+     "h": 443
+    },
+    {
+     "src": "images/display/880a5fe05e0d6f0c.jpg",
+     "alt": "Music typography mural",
+     "full": "images/full/880a5fe05e0d6f0c.jpg",
+     "thumb": "images/thumb/880a5fe05e0d6f0c.jpg",
+     "w": 720,
+     "h": 960
+    }
+   ],
+   "location": "178/15 Wiset Road, Rawai, Mueang Phuket, Phuket 83130, Thailand",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=The+Factory+Phuket+Rawai",
+     "primary": true
+    },
+    {
+     "label": "Venue website",
+     "href": "https://thefactoryphuket.com/",
+     "primary": false
+    }
+   ],
+   "coords": [
+    7.7797375,
+    98.329390625
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "khanom",
+   "number": "02",
+   "area": "Khanom",
+   "title": "Khanom Sea Beach Resort",
+   "subtitle": "Nakhon Si Thammarat · Beachfront installation",
+   "hero": {
+    "src": "images/display/8cab31210e51b7a8.jpg",
+    "alt": "Painted surfboards at Khanom Sea Beach Resort",
+    "full": "images/full/8cab31210e51b7a8.jpg",
+    "thumb": "images/thumb/8cab31210e51b7a8.jpg",
+    "w": 960,
+    "h": 720
+   },
+   "photos": [
+    {
+     "src": "images/display/8cab31210e51b7a8.jpg",
+     "alt": "Surfboard artwork, view 1",
+     "full": "images/full/8cab31210e51b7a8.jpg",
+     "thumb": "images/thumb/8cab31210e51b7a8.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/d7226d58d8b4f172.jpg",
+     "alt": "Surfboard artwork, view 2",
+     "full": "images/full/d7226d58d8b4f172.jpg",
+     "thumb": "images/thumb/d7226d58d8b4f172.jpg",
+     "w": 960,
+     "h": 774
+    }
+   ],
+   "location": "25/7 Moo 2, Khanom, Khanom District, Nakhon Si Thammarat 80210, Thailand",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Khanom+Sea+Beach+Resort",
+     "primary": true
+    },
+    {
+     "label": "Venue Facebook",
+     "href": "https://web.facebook.com/khanomseabeachresort",
+     "primary": false
+    }
+   ],
+   "coords": [
+    9.193166,
+    99.873719
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "gabi",
+   "number": "03",
+   "area": "Chalong",
+   "title": "Cafe Gabi",
+   "subtitle": "Phuket · Exterior wall art",
+   "hero": {
+    "src": "images/display/3bf61973de9d5267.jpg",
+    "alt": "Geometric blue whale mural",
+    "full": "images/full/3bf61973de9d5267.jpg",
+    "thumb": "images/thumb/3bf61973de9d5267.jpg",
+    "w": 720,
+    "h": 960
+   },
+   "photos": [
+    {
+     "src": "images/display/3bf61973de9d5267.jpg",
+     "alt": "Blue whale mural",
+     "full": "images/full/3bf61973de9d5267.jpg",
+     "thumb": "images/thumb/3bf61973de9d5267.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/be28d0bfa72666b3.jpg",
+     "alt": "Cafe Gabi lettering and fish",
+     "full": "images/full/be28d0bfa72666b3.jpg",
+     "thumb": "images/thumb/be28d0bfa72666b3.jpg",
+     "w": 960,
+     "h": 720
+    }
+   ],
+   "location": "26/3 Chao Fah Tawan Tok Road, Chalong, Mueang Phuket, Phuket 83130, Thailand",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=7.84688,98.33425",
+     "primary": true
+    },
+    {
+     "label": "Venue Facebook",
+     "href": "https://www.facebook.com/cafegabiphuket",
+     "primary": false
+    }
+   ],
+   "coords": [
+    7.84688,
+    98.33425
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "supergirl",
+   "number": "04",
+   "area": "Si Sunthon",
+   "title": "Supergirl Jaroonsak Muaythai Gym",
+   "subtitle": "Now Jaroonsak Muaythai Gym · Phuket",
+   "hero": {
+    "src": "images/display/09c1fd7009cc214f.jpg",
+    "alt": "Supergirl Jaroonsak Gym painted logo",
+    "full": "images/full/09c1fd7009cc214f.jpg",
+    "thumb": "images/thumb/09c1fd7009cc214f.jpg",
+    "fit": "contain",
+    "bg": "#292929",
+    "w": 720,
+    "h": 960
+   },
+   "photos": [
+    {
+     "src": "images/display/09c1fd7009cc214f.jpg",
+     "alt": "Gym branding mural",
+     "full": "images/full/09c1fd7009cc214f.jpg",
+     "thumb": "images/thumb/09c1fd7009cc214f.jpg",
+     "w": 720,
+     "h": 960
+    }
+   ],
+   "location": "142/34 Moo 6, Rural Road PK 4015, Si Sunthon, Thalang, Phuket 83110, Thailand",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=7.996078,98.333819&query_place_id=ChIJGeQcKQA3UDARniqHZ60hhRU",
+     "primary": true
+    },
+    {
+     "label": "Venue website",
+     "href": "https://www.jaroonsakmuaythaigym.com/",
+     "primary": false
+    }
+   ],
+   "coords": [
+    7.996078,
+    98.333819
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "bracey",
+   "number": "05",
+   "area": "Kamala",
+   "title": "Bracey Budz",
+   "subtitle": "Phuket · Interior wall art",
+   "hero": {
+    "src": "images/display/1bdf284e3963ff06.jpg",
+    "alt": "Bracey Budz cartoon mural",
+    "full": "images/full/1bdf284e3963ff06.jpg",
+    "thumb": "images/thumb/1bdf284e3963ff06.jpg",
+    "w": 960,
+    "h": 704
+   },
+   "photos": [
+    {
+     "src": "images/display/1bdf284e3963ff06.jpg",
+     "alt": "Bracey Budz mural",
+     "full": "images/full/1bdf284e3963ff06.jpg",
+     "thumb": "images/thumb/1bdf284e3963ff06.jpg",
+     "w": 960,
+     "h": 704
+    }
+   ],
+   "location": "75/21 Moo 3, Kamala, Kathu, Phuket 83150, Thailand",
+   "notes": [
+    "Map pin approximate; branch and exact coordinates pending artist confirmation."
+   ],
+   "links": [],
+   "coords": [
+    7.949,
+    98.283
+   ],
+   "pinNote": "approximate area"
+  },
+  {
+   "id": "colizeum",
+   "number": "06",
+   "area": "Phuket Town",
+   "title": "Colizeum PhuketTown Esports",
+   "subtitle": "Phuket · Gaming-themed interior murals",
+   "hero": {
+    "src": "images/display/f0e0211fd487acec.jpg",
+    "alt": "Gaming character mural",
+    "full": "images/full/f0e0211fd487acec.jpg",
+    "thumb": "images/thumb/f0e0211fd487acec.jpg",
+    "fit": "contain",
+    "bg": "#202020",
+    "w": 707,
+    "h": 960
+   },
+   "photos": [
+    {
+     "src": "images/display/f0e0211fd487acec.jpg",
+     "alt": "Green orc portrait",
+     "full": "images/full/f0e0211fd487acec.jpg",
+     "thumb": "images/thumb/f0e0211fd487acec.jpg",
+     "w": 707,
+     "h": 960
+    },
+    {
+     "src": "images/display/0bc8ed421d51b6f8.jpg",
+     "alt": "Armored swordsman",
+     "full": "images/full/0bc8ed421d51b6f8.jpg",
+     "thumb": "images/thumb/0bc8ed421d51b6f8.jpg",
+     "w": 707,
+     "h": 960
+    },
+    {
+     "src": "images/display/c39b16eb69189ea8.jpg",
+     "alt": "Horned fantasy character",
+     "full": "images/full/c39b16eb69189ea8.jpg",
+     "thumb": "images/thumb/c39b16eb69189ea8.jpg",
+     "w": 707,
+     "h": 960
+    },
+    {
+     "src": "images/display/7d8ce484027c8b23.jpg",
+     "alt": "Blue water elemental",
+     "full": "images/full/7d8ce484027c8b23.jpg",
+     "thumb": "images/thumb/7d8ce484027c8b23.jpg",
+     "w": 707,
+     "h": 960
+    },
+    {
+     "src": "images/display/49154df1632f2423.jpg",
+     "alt": "Masked fighter portrait",
+     "full": "images/full/49154df1632f2423.jpg",
+     "thumb": "images/thumb/49154df1632f2423.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/deca7a18134e2832.jpg",
+     "alt": "Mortal Kombat fighter and dragon",
+     "full": "images/full/deca7a18134e2832.jpg",
+     "thumb": "images/thumb/deca7a18134e2832.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/47e7a84dd7127224.jpg",
+     "alt": "Gaming character panels, right",
+     "full": "images/full/47e7a84dd7127224.jpg",
+     "thumb": "images/thumb/47e7a84dd7127224.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/651906aa67af477e.jpg",
+     "alt": "Gaming character panels, left",
+     "full": "images/full/651906aa67af477e.jpg",
+     "thumb": "images/thumb/651906aa67af477e.jpg",
+     "w": 742,
+     "h": 960
+    }
+   ],
+   "location": "2/37 Wirat Hong Yok Road, Talat Nuea, Mueang Phuket, Phuket 83000, Thailand",
+   "notes": [
+    "Map pin approximate; exact coordinates pending confirmation."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Colizeum+PhuketTown+Esports&query_place_id=ChIJFybBYWUxUDART_HIM0EkSaY",
+     "primary": true
+    },
+    {
+     "label": "Venue website",
+     "href": "https://colizeumphuket.com/",
+     "primary": false
+    }
+   ],
+   "coords": [
+    7.881,
+    98.379
+   ],
+   "pinNote": "approximate pin"
+  },
+  {
+   "id": "highclub",
+   "number": "07",
+   "area": "Patong",
+   "title": "High Club Phuket",
+   "subtitle": "Phuket · Space-themed interior murals",
+   "hero": {
+    "src": "images/display/79d25cdabcdc5d8e.jpg",
+    "alt": "Astronaut mural",
+    "full": "images/full/79d25cdabcdc5d8e.jpg",
+    "thumb": "images/thumb/79d25cdabcdc5d8e.jpg",
+    "fit": "contain",
+    "bg": "#202020",
+    "w": 960,
+    "h": 878
+   },
+   "photos": [
+    {
+     "src": "images/display/79d25cdabcdc5d8e.jpg",
+     "alt": "Astronaut mural photograph 1",
+     "full": "images/full/79d25cdabcdc5d8e.jpg",
+     "thumb": "images/thumb/79d25cdabcdc5d8e.jpg",
+     "w": 960,
+     "h": 878
+    },
+    {
+     "src": "images/display/5f9b1aa48270f95c.jpg",
+     "alt": "Astronaut mural photograph 2",
+     "full": "images/full/5f9b1aa48270f95c.jpg",
+     "thumb": "images/thumb/5f9b1aa48270f95c.jpg",
+     "w": 960,
+     "h": 960
+    },
+    {
+     "src": "images/display/9eeae1b981dddb7b.jpg",
+     "alt": "Astronaut mural photograph 3",
+     "full": "images/full/9eeae1b981dddb7b.jpg",
+     "thumb": "images/thumb/9eeae1b981dddb7b.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/76efa94d76fb15cb.jpg",
+     "alt": "Astronaut mural photograph 4",
+     "full": "images/full/76efa94d76fb15cb.jpg",
+     "thumb": "images/thumb/76efa94d76fb15cb.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/26f95e412db90075.jpg",
+     "alt": "Astronaut mural photograph 5",
+     "full": "images/full/26f95e412db90075.jpg",
+     "thumb": "images/thumb/26f95e412db90075.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/7bbbc2783c36f051.jpg",
+     "alt": "Astronaut mural photograph 6",
+     "full": "images/full/7bbbc2783c36f051.jpg",
+     "thumb": "images/thumb/7bbbc2783c36f051.jpg",
+     "w": 960,
+     "h": 960
+    }
+   ],
+   "location": "68 Phang Muang Sai Kor, Patong, Kathu, Phuket 83150, Thailand",
+   "notes": [
+    "Map pin approximate; historical mural location and exact coordinates pending artist confirmation."
+   ],
+   "links": [],
+   "coords": [
+    7.886,
+    98.3
+   ],
+   "pinNote": "approximate pin"
+  },
+  {
+   "id": "blueray",
+   "number": "08",
+   "area": "Phang Nga",
+   "title": "Blue Ray Bar",
+   "subtitle": "Khai Nok Island · Painted panels",
+   "hero": {
+    "src": "images/display/9988257500c59f8b.jpg",
+    "alt": "Blue Ray Bar painted ray panels",
+    "full": "images/full/9988257500c59f8b.jpg",
+    "thumb": "images/thumb/9988257500c59f8b.jpg",
+    "fit": "contain",
+    "bg": "#202020",
+    "w": 960,
+    "h": 442
+   },
+   "photos": [
+    {
+     "src": "images/display/9988257500c59f8b.jpg",
+     "alt": "Ray artwork",
+     "full": "images/full/9988257500c59f8b.jpg",
+     "thumb": "images/thumb/9988257500c59f8b.jpg",
+     "w": 960,
+     "h": 442
+    }
+   ],
+   "location": "VGR7+PX5 Khai Nok Island, Phru Nai, Ko Yao District, Phang Nga 83000, Thailand",
+   "notes": [
+    "Pin derived from published plus code; installation not independently confirmed."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Blue+Ray+Bar+Khai+Nok&query_place_id=ChIJzdoS1NDNUTAR6bErZfTHsuM",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.8917625000000005,
+    98.514984375
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "saksupha",
+   "number": "09",
+   "area": "Prachin Buri",
+   "title": "Saksupha Resort",
+   "subtitle": "Na Di · Floral and animal wall art",
+   "hero": {
+    "src": "images/display/16b87aff80ac3100.jpg",
+    "alt": "Purple floral mural in resort dining hall",
+    "full": "images/full/16b87aff80ac3100.jpg",
+    "thumb": "images/thumb/16b87aff80ac3100.jpg",
+    "fit": "contain",
+    "bg": "#202020",
+    "w": 960,
+    "h": 442
+   },
+   "photos": [
+    {
+     "src": "images/display/16b87aff80ac3100.jpg",
+     "alt": "Floral mural panorama",
+     "full": "images/full/16b87aff80ac3100.jpg",
+     "thumb": "images/thumb/16b87aff80ac3100.jpg",
+     "w": 960,
+     "h": 442
+    },
+    {
+     "src": "images/display/6486c7f719809772.jpg",
+     "alt": "Gray cat and orange butterfly mural",
+     "full": "images/full/6486c7f719809772.jpg",
+     "thumb": "images/thumb/6486c7f719809772.jpg",
+     "w": 960,
+     "h": 720
+    }
+   ],
+   "location": "28 Moo 4, Saphan Hin, Na Di, Prachin Buri 25220, Thailand",
+   "notes": [
+    "Pin based on published directory coordinates; exact mural position not independently verified."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Saksupha+Resort+Prachin+Buri",
+     "primary": true
+    },
+    {
+     "label": "Venue website",
+     "href": "https://www.saksupha.net",
+     "primary": false
+    }
+   ],
+   "coords": [
+    14.1201305,
+    101.7315598
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "baumanburi",
+   "number": "10",
+   "area": "Patong",
+   "title": "Baumanburi Hotel",
+   "subtitle": "Kathu · Painted hotel signage",
+   "hero": {
+    "src": "images/display/3736b9c9904a084e.jpg",
+    "alt": "Baumanburi Hotel painted entrance sign",
+    "full": "images/full/3736b9c9904a084e.jpg",
+    "thumb": "images/thumb/3736b9c9904a084e.jpg",
+    "fit": "contain",
+    "bg": "#202020",
+    "w": 960,
+    "h": 752
+   },
+   "photos": [
+    {
+     "src": "images/display/3736b9c9904a084e.jpg",
+     "alt": "Painted hotel sign",
+     "full": "images/full/3736b9c9904a084e.jpg",
+     "thumb": "images/thumb/3736b9c9904a084e.jpg",
+     "w": 960,
+     "h": 752
+    }
+   ],
+   "location": "239/1 Rat-U-Thit 200 Pi Road, Patong Beach, Kathu, Phuket 83150, Thailand",
+   "notes": [
+    "Hotel coordinates; exact sign position not independently verified."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Baumanburi+Hotel+Patong",
+     "primary": true
+    },
+    {
+     "label": "Venue website",
+     "href": "https://www.baumanburi.co.th/",
+     "primary": false
+    }
+   ],
+   "coords": [
+    7.88634,
+    98.2945
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "mexican",
+   "number": "11",
+   "area": "Choeng Thale",
+   "title": "The Mexican",
+   "subtitle": "Boat Avenue · Sugar skull artwork",
+   "hero": {
+    "src": "images/display/1f12ffb5e3bc37dd.jpg",
+    "alt": "The Mexican exterior with sugar skull artwork",
+    "full": "images/full/1f12ffb5e3bc37dd.jpg",
+    "thumb": "images/thumb/1f12ffb5e3bc37dd.jpg",
+    "w": 960,
+    "h": 455
+   },
+   "photos": [
+    {
+     "src": "images/display/1f12ffb5e3bc37dd.jpg",
+     "alt": "Restaurant exterior",
+     "full": "images/full/1f12ffb5e3bc37dd.jpg",
+     "thumb": "images/thumb/1f12ffb5e3bc37dd.jpg",
+     "w": 960,
+     "h": 455
+    },
+    {
+     "src": "images/display/f96716888318453b.jpg",
+     "alt": "Sugar skull painting in progress",
+     "full": "images/full/f96716888318453b.jpg",
+     "thumb": "images/thumb/f96716888318453b.jpg",
+     "w": 720,
+     "h": 960
+    }
+   ],
+   "location": "100/19 Bang Tao Soi 1, Srisoonthorn Road, Choeng Thale, Thalang, Phuket 83110, Thailand",
+   "notes": [
+    "Approximate Boat Avenue pin; exact coordinates not independently verified."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=The+Mexican+Boat+Avenue+Phuket&query_place_id=ChIJ747nptk5UDARKLnNxb7q8N8",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.993,
+    98.306
+   ],
+   "pinNote": "approximate pin"
+  },
+  {
+   "id": "patongSchool",
+   "number": "12",
+   "area": "Patong",
+   "title": "Patong Municipality Kindergarten 1",
+   "subtitle": "62 Sainamyen Road, Patong, Kathu, Phuket 83150 · Ocean-themed school murals",
+   "hero": {
+    "src": "images/display/13d569d3e222c990.jpg",
+    "alt": "School exterior ocean mural",
+    "full": "images/full/13d569d3e222c990.jpg",
+    "thumb": "images/thumb/13d569d3e222c990.jpg",
+    "fit": "contain",
+    "bg": "#202020",
+    "w": 960,
+    "h": 443
+   },
+   "photos": [
+    {
+     "src": "images/display/13d569d3e222c990.jpg",
+     "alt": "School exterior ocean mural",
+     "full": "images/full/13d569d3e222c990.jpg",
+     "thumb": "images/thumb/13d569d3e222c990.jpg",
+     "w": 960,
+     "h": 443
+    },
+    {
+     "src": "images/display/a9fc95d9e9d4b3fd.jpg",
+     "alt": "Coral reef and stingray mural",
+     "full": "images/full/a9fc95d9e9d4b3fd.jpg",
+     "thumb": "images/thumb/a9fc95d9e9d4b3fd.jpg",
+     "w": 960,
+     "h": 443
+    },
+    {
+     "src": "images/display/812888918fc2dacd.jpg",
+     "alt": "Courtyard whale mural",
+     "full": "images/full/812888918fc2dacd.jpg",
+     "thumb": "images/thumb/812888918fc2dacd.jpg",
+     "w": 960,
+     "h": 443
+    }
+   ],
+   "location": "62 Sainamyen Road, Patong, Kathu, Phuket 83150, Thailand",
+   "notes": [
+    "Approximate pin; exact position pending confirmation."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://maps.app.goo.gl/NhmWnHAN3ugBWs2j9",
+     "primary": true
+    },
+    {
+     "label": "School website",
+     "href": "https://www.pmkschool.ac.th/",
+     "primary": false
+    }
+   ],
+   "coords": [
+    7.8970621,
+    98.3016582
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "freedom",
+   "number": "13",
+   "area": "Nakalay",
+   "title": "Freedom Bar Nakalay",
+   "subtitle": "Kamala · Painted entrance gate",
+   "hero": {
+    "src": "images/display/635e8ad9b4b4b4e9.jpg",
+    "alt": "Freedom Bar painted entrance gate",
+    "full": "images/full/635e8ad9b4b4b4e9.jpg",
+    "thumb": "images/thumb/635e8ad9b4b4b4e9.jpg",
+    "fit": "contain",
+    "bg": "#202020",
+    "w": 720,
+    "h": 960
+   },
+   "photos": [
+    {
+     "src": "images/display/635e8ad9b4b4b4e9.jpg",
+     "alt": "Painted tropical sunset gate",
+     "full": "images/full/635e8ad9b4b4b4e9.jpg",
+     "thumb": "images/thumb/635e8ad9b4b4b4e9.jpg",
+     "w": 720,
+     "h": 960
+    }
+   ],
+   "location": "W7FG+3V8, Kamala, Kathu District, Phuket 83150, Thailand",
+   "notes": [
+    "Pin based on published venue coordinates; current artwork condition not verified."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Freedom+Bar+Nakalay&query_place_id=ChIJF7ovw4M7UDAR18NYnKhofNU",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.922797,
+    98.277145
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "candyz",
+   "number": "14",
+   "area": "Rawai",
+   "title": "Candyz Termtem Sai Yuan - Rawai",
+   "subtitle": "Rawai · Interior and exterior murals",
+   "hero": {
+    "src": "images/display/e6bafd9ae155a96d.jpg",
+    "alt": "Candyz coastal mural",
+    "full": "images/full/e6bafd9ae155a96d.jpg",
+    "thumb": "images/thumb/e6bafd9ae155a96d.jpg",
+    "fit": "contain",
+    "bg": "#202020",
+    "w": 720,
+    "h": 960
+   },
+   "photos": [
+    {
+     "src": "images/display/e6bafd9ae155a96d.jpg",
+     "alt": "Coastal mural",
+     "full": "images/full/e6bafd9ae155a96d.jpg",
+     "thumb": "images/thumb/e6bafd9ae155a96d.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/f381f1829b194cfa.jpg",
+     "alt": "Portrait mural",
+     "full": "images/full/f381f1829b194cfa.jpg",
+     "thumb": "images/thumb/f381f1829b194cfa.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/d4a3d1991191c0b2.jpg",
+     "alt": "Botanical mural",
+     "full": "images/full/d4a3d1991191c0b2.jpg",
+     "thumb": "images/thumb/d4a3d1991191c0b2.jpg",
+     "w": 960,
+     "h": 720
+    }
+   ],
+   "location": "50, 57 Soi Saiyuan, Rawai, Mueang Phuket District, Phuket 83100, Thailand",
+   "notes": [
+    "Approximate Sai Yuan area pin; exact venue coordinates not verified."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Candyz+Termtem+Sai+Yuan+Rawai&query_place_id=ChIJ7Xcr3jUvUDARRf2iR1_Bb_E",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.79594,
+    98.31522
+   ],
+   "pinNote": "approximate pin"
+  },
+  {
+   "id": "sapapaya",
+   "number": "15",
+   "area": "Patong",
+   "title": "Sapapaya Phuket",
+   "subtitle": "Kathu · Restaurant murals",
+   "hero": {
+    "src": "images/display/83277f74852eab92.jpg",
+    "alt": "Tropical sunset portrait mural",
+    "full": "images/full/83277f74852eab92.jpg",
+    "thumb": "images/thumb/83277f74852eab92.jpg",
+    "fit": "contain",
+    "bg": "#202020",
+    "w": 960,
+    "h": 720
+   },
+   "photos": [
+    {
+     "src": "images/display/83277f74852eab92.jpg",
+     "alt": "Tropical sunset portrait mural",
+     "full": "images/full/83277f74852eab92.jpg",
+     "thumb": "images/thumb/83277f74852eab92.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/db250597f4949181.jpg",
+     "alt": "Sapapaya cartoon chef logo",
+     "full": "images/full/db250597f4949181.jpg",
+     "thumb": "images/thumb/db250597f4949181.jpg",
+     "w": 720,
+     "h": 960
+    }
+   ],
+   "location": "168/24 Soi Nanairoumjai, Patong, Kathu, Phuket 83150, Thailand",
+   "notes": [
+    "Approximate Patong area pin; exact coordinates not verified. Venue listed as temporarily closed; artwork condition unknown."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Sapapaya+Phuket&query_place_id=ChIJGTMZOo07UDARCBm5wF_hfC0",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.883,
+    98.298
+   ],
+   "pinNote": "approximate pin"
+  },
+  {
+   "id": "pinkflamingo",
+   "number": "16",
+   "area": "Phuket Old Town",
+   "title": "Pink Flamingo Tropical Concept Store",
+   "subtitle": "Mueang Phuket · Interior and exterior murals",
+   "hero": {
+    "src": "images/display/b6267805613b2bec.jpg",
+    "alt": "Pink Flamingo exterior",
+    "full": "images/full/b6267805613b2bec.jpg",
+    "thumb": "images/thumb/b6267805613b2bec.jpg",
+    "fit": "contain",
+    "bg": "#202020",
+    "w": 960,
+    "h": 540
+   },
+   "photos": [
+    {
+     "src": "images/display/4ddd3eb9ba30428e.jpg",
+     "alt": "Concept store painted signage",
+     "full": "images/full/4ddd3eb9ba30428e.jpg",
+     "thumb": "images/thumb/4ddd3eb9ba30428e.jpg",
+     "w": 528,
+     "h": 960
+    },
+    {
+     "src": "images/display/a9d7ec9bbc1daf6a.jpg",
+     "alt": "Interior tropical mural overview",
+     "full": "images/full/a9d7ec9bbc1daf6a.jpg",
+     "thumb": "images/thumb/a9d7ec9bbc1daf6a.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/3d74286879b65263.jpg",
+     "alt": "Flamingo and tropical foliage",
+     "full": "images/full/3d74286879b65263.jpg",
+     "thumb": "images/thumb/3d74286879b65263.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/3b4e0067c7db8a0b.jpg",
+     "alt": "Interior botanical walls",
+     "full": "images/full/3b4e0067c7db8a0b.jpg",
+     "thumb": "images/thumb/3b4e0067c7db8a0b.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/423a64d37ae5420d.jpg",
+     "alt": "Tropical doorway",
+     "full": "images/full/423a64d37ae5420d.jpg",
+     "thumb": "images/thumb/423a64d37ae5420d.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/bc9d2a290df823bc.jpg",
+     "alt": "Flamingo typography mural",
+     "full": "images/full/bc9d2a290df823bc.jpg",
+     "thumb": "images/thumb/bc9d2a290df823bc.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/c38d5ffd02a89c8e.jpg",
+     "alt": "Exterior doorway and flamingo mural",
+     "full": "images/full/c38d5ffd02a89c8e.jpg",
+     "thumb": "images/thumb/c38d5ffd02a89c8e.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/b6267805613b2bec.jpg",
+     "alt": "Wide exterior view",
+     "full": "images/full/b6267805613b2bec.jpg",
+     "thumb": "images/thumb/b6267805613b2bec.jpg",
+     "w": 960,
+     "h": 540
+    }
+   ],
+   "location": "39/12 Yaowarad Road, Talat Yai, Mueang Phuket, Phuket 83000, Thailand",
+   "notes": [
+    "Approximate Old Town pin; original 2019 mural address and current condition not independently verified."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Pink+Flamingo+Cafe+Phuket&query_place_id=ChIJ8d22efAxUDARFacSyNosqS0",
+     "primary": true
+    },
+    {
+     "label": "Venue links",
+     "href": "https://linktr.ee/pinkflamingophuket",
+     "primary": false
+    }
+   ],
+   "coords": [
+    7.885,
+    98.389
+   ],
+   "pinNote": "approximate pin"
+  },
+  {
+   "id": "bebop",
+   "number": "17",
+   "area": "Phuket Old Town",
+   "title": "Bebop Live Music Bar",
+   "subtitle": "Mueang Phuket · Jazz-themed entrance murals",
+   "hero": {
+    "src": "images/display/453187eb42651949.jpg",
+    "alt": "Both Bebop entrance murals",
+    "full": "images/full/453187eb42651949.jpg",
+    "thumb": "images/thumb/453187eb42651949.jpg",
+    "w": 960,
+    "h": 720
+   },
+   "photos": [
+    {
+     "src": "images/display/94b8107f99a37aba.jpg",
+     "alt": "Trumpet player portrait",
+     "full": "images/full/94b8107f99a37aba.jpg",
+     "thumb": "images/thumb/94b8107f99a37aba.jpg",
+     "w": 540,
+     "h": 960
+    },
+    {
+     "src": "images/display/453187eb42651949.jpg",
+     "alt": "Both entrance murals",
+     "full": "images/full/453187eb42651949.jpg",
+     "thumb": "images/thumb/453187eb42651949.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/b7c6a5713e56dd8d.jpg",
+     "alt": "Vintage jazz club scene",
+     "full": "images/full/b7c6a5713e56dd8d.jpg",
+     "thumb": "images/thumb/b7c6a5713e56dd8d.jpg",
+     "w": 720,
+     "h": 960
+    }
+   ],
+   "location": "2nd floor, VELA Phuket Old Town, 20–24 Yaowarat Road, Talat Yai, Mueang Phuket, Phuket 83000, Thailand",
+   "notes": [
+    "Approximate Old Town pin; venue address and trumpet mural corroborated by Phuket101."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Bebop+Live+Music+Bar+VELA+Phuket",
+     "primary": true
+    },
+    {
+     "label": "Venue information",
+     "href": "https://www.phuket101.net/bebop-live-music-bar/",
+     "primary": false
+    }
+   ],
+   "coords": [
+    7.884,
+    98.388
+   ],
+   "pinNote": "approximate pin"
+  },
+  {
+   "id": "chalongbay",
+   "number": "18",
+   "area": "Chalong",
+   "title": "The Distillery Phuket - Home of Chalong Bay",
+   "subtitle": "Mueang Phuket · Branding and tropical murals",
+   "hero": {
+    "src": "images/display/f1539989f2257fbe.jpg",
+    "alt": "Tropical parrot mural",
+    "full": "images/full/f1539989f2257fbe.jpg",
+    "thumb": "images/thumb/f1539989f2257fbe.jpg",
+    "w": 528,
+    "h": 960
+   },
+   "photos": [
+    {
+     "src": "images/display/cfa83fd196cae7b6.jpg",
+     "alt": "Interior brand lettering",
+     "full": "images/full/cfa83fd196cae7b6.jpg",
+     "thumb": "images/thumb/cfa83fd196cae7b6.jpg",
+     "w": 528,
+     "h": 960
+    },
+    {
+     "src": "images/display/275da8955bebf4f4.jpg",
+     "alt": "Exterior boundary wall signage",
+     "full": "images/full/275da8955bebf4f4.jpg",
+     "thumb": "images/thumb/275da8955bebf4f4.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/f1539989f2257fbe.jpg",
+     "alt": "Tropical parrot mural",
+     "full": "images/full/f1539989f2257fbe.jpg",
+     "thumb": "images/thumb/f1539989f2257fbe.jpg",
+     "w": 528,
+     "h": 960
+    }
+   ],
+   "location": "14/2 Moo 2, Soi Palai 2, Chalong, Mueang Phuket, Phuket 83130, Thailand",
+   "notes": [
+    "Address verified on official website; coordinates from published venue guide."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=7.841599,98.352377",
+     "primary": true
+    },
+    {
+     "label": "Venue information",
+     "href": "https://chalongbayrum.com/",
+     "primary": false
+    }
+   ],
+   "coords": [
+    7.841599,
+    98.352377
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "delcafe",
+   "number": "19",
+   "area": "Patong",
+   "title": "Del Cafe",
+   "subtitle": "Kathu · Painted branding",
+   "hero": {
+    "src": "images/display/6304f409b15cb751.jpg",
+    "alt": "Del Cafe bee logo mural",
+    "full": "images/full/6304f409b15cb751.jpg",
+    "thumb": "images/thumb/6304f409b15cb751.jpg",
+    "w": 960,
+    "h": 720
+   },
+   "photos": [
+    {
+     "src": "images/display/6304f409b15cb751.jpg",
+     "alt": "Del Cafe mural",
+     "full": "images/full/6304f409b15cb751.jpg",
+     "thumb": "images/thumb/6304f409b15cb751.jpg",
+     "w": 960,
+     "h": 720
+    }
+   ],
+   "location": "Sainamyen Road, Patong, Kathu, Phuket 83150, Thailand",
+   "notes": [
+    "Street address corroborated by venue listings; approximate area pin, exact coordinates not verified."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Del+Cafe+Patong&query_place_id=ChIJo2zNCLg7UDARV5JWZO7w0WA",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.897,
+    98.302
+   ],
+   "pinNote": "approximate pin"
+  },
+  {
+   "id": "madoobua",
+   "number": "20",
+   "area": "Thalang",
+   "title": "Ma Doo Bua Café",
+   "subtitle": "Thalang · Interior branding and decorative murals",
+   "hero": {
+    "src": "images/display/123c5aad3f6b46bc.jpg",
+    "alt": "Ma Doo Bua painted logo",
+    "full": "images/full/123c5aad3f6b46bc.jpg",
+    "thumb": "images/thumb/123c5aad3f6b46bc.jpg",
+    "w": 960,
+    "h": 540
+   },
+   "photos": [
+    {
+     "src": "images/display/123c5aad3f6b46bc.jpg",
+     "alt": "Café logo and lily illustrations",
+     "full": "images/full/123c5aad3f6b46bc.jpg",
+     "thumb": "images/thumb/123c5aad3f6b46bc.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/1c6f32d6df7aa87f.jpg",
+     "alt": "Decorative Thai numerals",
+     "full": "images/full/1c6f32d6df7aa87f.jpg",
+     "thumb": "images/thumb/1c6f32d6df7aa87f.jpg",
+     "w": 960,
+     "h": 540
+    }
+   ],
+   "location": "310/51 Moo 1, Baandon-Cherngtalay Road, Thep Krasattri, Thalang, Phuket 83110, Thailand",
+   "notes": [
+    "Address verified on official website; approximate area pin, exact coordinates not verified."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Ma+Doo+Bua+Cafe+Phuket",
+     "primary": true
+    },
+    {
+     "label": "Venue website",
+     "href": "https://www.madoobua.com/",
+     "primary": false
+    }
+   ],
+   "coords": [
+    8.02,
+    98.322
+   ],
+   "pinNote": "approximate pin"
+  },
+  {
+   "id": "newmototire",
+   "number": "BANGKOK",
+   "area": "",
+   "title": "Newmototire",
+   "subtitle": "",
+   "hero": {
+    "src": "images/display/824025871e560baa.webp",
+    "alt": "Scooter mural",
+    "w": 2048,
+    "h": 921
+   },
+   "photos": [
+    {
+     "src": "images/display/824025871e560baa.webp",
+     "alt": "Scooter mural",
+     "w": 2048,
+     "h": 921
+    }
+   ],
+   "location": "697 Soi Phet Kasem 69 (Bang Bon 3 Alley), Lak Song, Bang Khae, Bangkok 10160, Thailand",
+   "notes": [
+    "Address verified; map pin approximate."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Newmototire+Bang+Khae+Bangkok&query_place_id=ChIJZYPk7PG94jARhTE5dkayC4s",
+     "primary": true
+    }
+   ],
+   "coords": [
+    13.684,
+    100.391
+   ],
+   "pinNote": "approximate pin"
+  },
+  {
+   "id": "nonthaburi",
+   "number": "22",
+   "area": "Nonthaburi",
+   "title": "STREET ART @ NONTHABURI",
+   "subtitle": "Bang Si Muang · Riverside murals",
+   "hero": {
+    "src": "images/display/30a6a662b72661b9.jpg",
+    "alt": "Nonthaburi landmarks and blue tuk-tuk beneath the bridge",
+    "full": "images/full/30a6a662b72661b9.jpg",
+    "thumb": "images/thumb/30a6a662b72661b9.jpg",
+    "fit": "contain",
+    "bg": "#202020",
+    "w": 960,
+    "h": 540
+   },
+   "photos": [
+    {
+     "src": "images/display/30a6a662b72661b9.jpg",
+     "alt": "Nonthaburi landmarks and blue tuk-tuk beneath the bridge",
+     "full": "images/full/30a6a662b72661b9.jpg",
+     "thumb": "images/thumb/30a6a662b72661b9.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/84bbe49643c0c170.jpg",
+     "alt": "Wide view of street art beneath the bridge",
+     "full": "images/full/84bbe49643c0c170.jpg",
+     "thumb": "images/thumb/84bbe49643c0c170.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/435096c029554e1f.jpg",
+     "alt": "Panorama of the completed jigsaw mural",
+     "full": "images/full/435096c029554e1f.jpg",
+     "thumb": "images/thumb/435096c029554e1f.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/36fe2dba58cf6999.jpg",
+     "alt": "Crocodile and fish illusion mural beneath the bridge",
+     "full": "images/full/36fe2dba58cf6999.jpg",
+     "thumb": "images/thumb/36fe2dba58cf6999.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/589574c857e952b3.jpg",
+     "alt": "Painted scroll and bridge murals",
+     "full": "images/full/589574c857e952b3.jpg",
+     "thumb": "images/thumb/589574c857e952b3.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/473b5e0605861794.jpg",
+     "alt": "Jigsaw mural with riverside temples and royal barges",
+     "full": "images/full/473b5e0605861794.jpg",
+     "thumb": "images/thumb/473b5e0605861794.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/589bd140fdf0967e.jpg",
+     "alt": "Jigsaw mural with royal barges and samlor",
+     "full": "images/full/589bd140fdf0967e.jpg",
+     "thumb": "images/thumb/589bd140fdf0967e.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/238bf4ad2145e2b0.jpg",
+     "alt": "Jigsaw mural with samlor and market vendors",
+     "full": "images/full/238bf4ad2145e2b0.jpg",
+     "thumb": "images/thumb/238bf4ad2145e2b0.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/6ca95ec2eeaeb8af.jpg",
+     "alt": "Jigsaw mural with durians and fruit vendor",
+     "full": "images/full/6ca95ec2eeaeb8af.jpg",
+     "thumb": "images/thumb/6ca95ec2eeaeb8af.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/72575ea43bad9f96.jpg",
+     "alt": "Jigsaw mural with a potter",
+     "full": "images/full/72575ea43bad9f96.jpg",
+     "thumb": "images/thumb/72575ea43bad9f96.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/30b96046aa8cf904.jpg",
+     "alt": "Riverside landmarks mural in progress",
+     "full": "images/full/30b96046aa8cf904.jpg",
+     "thumb": "images/thumb/30b96046aa8cf904.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/8b7acb69cb93d292.jpg",
+     "alt": "Samlor and market mural in progress",
+     "full": "images/full/8b7acb69cb93d292.jpg",
+     "thumb": "images/thumb/8b7acb69cb93d292.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/1d236ea7804133aa.jpg",
+     "alt": "Fruit vendors and pottery in progress",
+     "full": "images/full/1d236ea7804133aa.jpg",
+     "thumb": "images/thumb/1d236ea7804133aa.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/f81f02e887a3a2df.jpg",
+     "alt": "Artists painting the bridge wall",
+     "full": "images/full/f81f02e887a3a2df.jpg",
+     "thumb": "images/thumb/f81f02e887a3a2df.jpg",
+     "w": 536,
+     "h": 960
+    }
+   ],
+   "location": "Under Maha Chesadabodindranusorn Bridge, on the Bang Si Muang side of the Chao Phraya River, Mueang Nonthaburi, Nonthaburi 11000, Thailand",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=13.8524343%2C100.4791871&query_place_id=ChIJeYie3nmb4jARY2-fyoGMq7g",
+     "primary": true
+    },
+    {
+     "label": "Site information",
+     "href": "https://mgronline.com/travel/detail/9620000123189",
+     "primary": false
+    }
+   ],
+   "coords": [
+    13.8524343,
+    100.4791871
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "avista",
+   "number": "23",
+   "area": "Patong",
+   "title": "Avista Hideaway Patong Resort & Spa",
+   "subtitle": "Kathu · Exterior wall art",
+   "hero": {
+    "src": "images/display/79256a9d092cd3be.jpg",
+    "alt": "Tropical cockatoo mural",
+    "full": "images/full/79256a9d092cd3be.jpg",
+    "thumb": "images/thumb/79256a9d092cd3be.jpg",
+    "w": 960,
+    "h": 741
+   },
+   "photos": [
+    {
+     "src": "images/display/79256a9d092cd3be.jpg",
+     "alt": "Tropical cockatoo mural",
+     "full": "images/full/79256a9d092cd3be.jpg",
+     "thumb": "images/thumb/79256a9d092cd3be.jpg",
+     "w": 960,
+     "h": 741
+    }
+   ],
+   "location": "39/9 Muen Ngern Road, Tri Trang Beach, Patong, Kathu, Phuket 83150, Thailand",
+   "notes": [
+    "Resort coordinates verified on Accor website; exact mural position within resort not verified."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=7.881189%2C98.278166",
+     "primary": true
+    },
+    {
+     "label": "Venue website",
+     "href": "https://all.accor.com/hotel/A245/index.en.shtml",
+     "primary": false
+    }
+   ],
+   "coords": [
+    7.881189,
+    98.278166
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "watsiri",
+   "number": "24",
+   "area": "Chalong",
+   "title": "Wat Siri Srila Suparam",
+   "subtitle": "Chalong · Painted ceremonial gong",
+   "hero": {
+    "src": "images/display/fe3eab83e3484242.jpg",
+    "alt": "Gold and black ceremonial gong",
+    "full": "images/full/fe3eab83e3484242.jpg",
+    "thumb": "images/thumb/fe3eab83e3484242.jpg",
+    "w": 533,
+    "h": 960
+   },
+   "photos": [
+    {
+     "src": "images/display/fe3eab83e3484242.jpg",
+     "alt": "Painted gong",
+     "full": "images/full/fe3eab83e3484242.jpg",
+     "thumb": "images/thumb/fe3eab83e3484242.jpg",
+     "w": 533,
+     "h": 960
+    }
+   ],
+   "location": "Moo 6, Chao Fa West Road, Chalong, Mueang Phuket, Thailand",
+   "notes": [
+    "Temple coordinates from OpenStreetMap; exact gong position not verified."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=7.85474%2C98.3289",
+     "primary": true
+    },
+    {
+     "label": "Site information",
+     "href": "https://mapcarta.com/W1258539216",
+     "primary": false
+    }
+   ],
+   "coords": [
+    7.85474,
+    98.3289
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "sindhorn",
+   "number": "25",
+   "area": "Bangkok",
+   "title": "Sindhorn Midtown Hotel Bangkok, Vignette Collection",
+   "subtitle": "Bangkok · ANJU Korean-themed murals",
+   "hero": {
+    "src": "images/display/0fb3598a70651515.jpg",
+    "alt": "Korean street scene mural",
+    "full": "images/full/0fb3598a70651515.jpg",
+    "thumb": "images/thumb/0fb3598a70651515.jpg",
+    "w": 960,
+    "h": 720
+   },
+   "photos": [
+    {
+     "src": "images/display/0fb3598a70651515.jpg",
+     "alt": "Artwork photograph 1",
+     "full": "images/full/0fb3598a70651515.jpg",
+     "thumb": "images/thumb/0fb3598a70651515.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/427dd644dd68972e.webp",
+     "alt": "Artwork photograph 2",
+     "w": 2048,
+     "h": 921
+    },
+    {
+     "src": "images/display/3deb28669b84da6f.jpg",
+     "alt": "Artwork photograph 3",
+     "full": "images/full/3deb28669b84da6f.jpg",
+     "thumb": "images/thumb/3deb28669b84da6f.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/a8ec5020e6abba91.jpg",
+     "alt": "Artwork photograph 4",
+     "full": "images/full/a8ec5020e6abba91.jpg",
+     "thumb": "images/thumb/a8ec5020e6abba91.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/12f9daa597325b92.jpg",
+     "alt": "Artwork photograph 5",
+     "full": "images/full/12f9daa597325b92.jpg",
+     "thumb": "images/thumb/12f9daa597325b92.jpg",
+     "w": 707,
+     "h": 960
+    },
+    {
+     "src": "images/display/fd0da3a6be81c234.jpg",
+     "alt": "Artwork photograph 6",
+     "full": "images/full/fd0da3a6be81c234.jpg",
+     "thumb": "images/thumb/fd0da3a6be81c234.jpg",
+     "w": 960,
+     "h": 720
+    }
+   ],
+   "location": "68 Soi Langsuan, Lumphini, Pathum Wan, Bangkok 10330, Thailand",
+   "notes": [
+    "Approximate hotel pin; exact artwork position not verified."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Sindhorn%20Midtown%20Hotel%20Bangkok%2C%20Vignette%20Collection%2068%20Soi%20Langsuan%2C%20Lumphini%2C%20Pathum%20Wan%2C%20Bangkok%2010330%2C%20Thailand",
+     "primary": true
+    },
+    {
+     "label": "Site information",
+     "href": "https://www.sindhornmidtown.com/",
+     "primary": false
+    }
+   ],
+   "coords": [
+    13.7406,
+    100.5434
+   ],
+   "pinNote": "approximate pin"
+  },
+  {
+   "id": "lakechalong",
+   "number": "26",
+   "area": "Chalong",
+   "title": "The Lake Chalong Hotel SHA Plus+",
+   "subtitle": "Chalong · Interior wall art",
+   "hero": {
+    "src": "images/display/281c0678b369c383.jpg",
+    "alt": "Tropical foliage mural",
+    "full": "images/full/281c0678b369c383.jpg",
+    "thumb": "images/thumb/281c0678b369c383.jpg",
+    "w": 960,
+    "h": 720
+   },
+   "photos": [
+    {
+     "src": "images/display/281c0678b369c383.jpg",
+     "alt": "Tropical foliage mural",
+     "full": "images/full/281c0678b369c383.jpg",
+     "thumb": "images/thumb/281c0678b369c383.jpg",
+     "w": 960,
+     "h": 720
+    }
+   ],
+   "location": "888/7 Moo 6, Soi Jaofa 14, Chalong, Mueang Phuket, Phuket 83130, Thailand",
+   "notes": [
+    "Hotel coordinates; exact mural position not verified."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=7.84939%2C98.33627",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.84939,
+    98.33627
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "takuapa",
+   "number": "27",
+   "area": "Phang Nga",
+   "title": "Takua Pa District",
+   "subtitle": "Phang Nga · Public wall and pavement art",
+   "hero": {
+    "src": "images/display/c7f80785c026c23a.jpg",
+    "alt": "Waterfall landscape mural, first wall",
+    "full": "images/full/c7f80785c026c23a.jpg",
+    "thumb": "images/thumb/c7f80785c026c23a.jpg",
+    "w": 960,
+    "h": 720
+   },
+   "photos": [
+    {
+     "src": "images/display/c7f80785c026c23a.jpg",
+     "alt": "Waterfall landscape mural, first wall",
+     "full": "images/full/c7f80785c026c23a.jpg",
+     "thumb": "images/thumb/c7f80785c026c23a.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/ae6edb758184f067.jpg",
+     "alt": "Waterfall landscape mural, second wall",
+     "full": "images/full/ae6edb758184f067.jpg",
+     "thumb": "images/thumb/ae6edb758184f067.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/0a8790a6e1550085.jpg",
+     "alt": "Three-dimensional pedestrian crossing",
+     "full": "images/full/0a8790a6e1550085.jpg",
+     "thumb": "images/thumb/0a8790a6e1550085.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/369f33f4ba03b1c3.jpg",
+     "alt": "Three-dimensional waterfall pavement mural",
+     "full": "images/full/369f33f4ba03b1c3.jpg",
+     "thumb": "images/thumb/369f33f4ba03b1c3.jpg",
+     "w": 960,
+     "h": 720
+    }
+   ],
+   "location": "Takua Pa, Phang Nga 82110, Thailand",
+   "notes": [
+    "Approximate district pin; exact artwork locations not specified."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=8.869,98.3436",
+     "primary": true
+    }
+   ],
+   "coords": [
+    8.869,
+    98.3436
+   ],
+   "pinNote": "approximate pin"
+  },
+  {
+   "id": "suratthani",
+   "number": "28",
+   "area": "Surat Thani",
+   "title": "Surat Thani",
+   "subtitle": "Southern Thailand · Outdoor mural",
+   "hero": {
+    "src": "images/display/d2809b7fd5313ccb.jpg",
+    "alt": "Yellow tropical flowers",
+    "full": "images/full/d2809b7fd5313ccb.jpg",
+    "thumb": "images/thumb/d2809b7fd5313ccb.jpg",
+    "w": 528,
+    "h": 960
+   },
+   "photos": [
+    {
+     "src": "images/display/d2809b7fd5313ccb.jpg",
+     "alt": "Yellow tropical flowers",
+     "full": "images/full/d2809b7fd5313ccb.jpg",
+     "thumb": "images/thumb/d2809b7fd5313ccb.jpg",
+     "w": 528,
+     "h": 960
+    },
+    {
+     "src": "images/display/e2f7cef2979a6a6c.jpg",
+     "alt": "Orange flowers around doorway",
+     "full": "images/full/e2f7cef2979a6a6c.jpg",
+     "thumb": "images/thumb/e2f7cef2979a6a6c.jpg",
+     "w": 528,
+     "h": 960
+    },
+    {
+     "src": "images/display/49b28014619f99f8.jpg",
+     "alt": "Sunrise and mountain landscape",
+     "full": "images/full/49b28014619f99f8.jpg",
+     "thumb": "images/thumb/49b28014619f99f8.jpg",
+     "w": 528,
+     "h": 960
+    },
+    {
+     "src": "images/display/a7a4488cd124ed3d.jpg",
+     "alt": "Pink tropical flowers",
+     "full": "images/full/a7a4488cd124ed3d.jpg",
+     "thumb": "images/thumb/a7a4488cd124ed3d.jpg",
+     "w": 528,
+     "h": 960
+    }
+   ],
+   "location": "Surat Thani",
+   "notes": [
+    "Approximate area pin; exact artwork location not specified."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=9.14011,99.33311",
+     "primary": true
+    }
+   ],
+   "coords": [
+    9.14011,
+    99.33311
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "stonebeach",
+   "number": "29",
+   "area": "Kalim",
+   "title": "Stone Beach Bar",
+   "subtitle": "Kalim, Phuket · Interior and exterior murals",
+   "hero": {
+    "src": "images/display/967e64bb96833715.jpg",
+    "alt": "Floral bar facade",
+    "full": "images/full/967e64bb96833715.jpg",
+    "thumb": "images/thumb/967e64bb96833715.jpg",
+    "w": 960,
+    "h": 442
+   },
+   "photos": [
+    {
+     "src": "images/display/967e64bb96833715.jpg",
+     "alt": "Floral bar facade",
+     "full": "images/full/967e64bb96833715.jpg",
+     "thumb": "images/thumb/967e64bb96833715.jpg",
+     "w": 960,
+     "h": 442
+    },
+    {
+     "src": "images/display/43cf7229e2d8d5a1.jpg",
+     "alt": "Peace symbol and flowers",
+     "full": "images/full/43cf7229e2d8d5a1.jpg",
+     "thumb": "images/thumb/43cf7229e2d8d5a1.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/c8bcad6d52c6d4cf.jpg",
+     "alt": "Mushroom mural",
+     "full": "images/full/c8bcad6d52c6d4cf.jpg",
+     "thumb": "images/thumb/c8bcad6d52c6d4cf.jpg",
+     "w": 960,
+     "h": 443
+    },
+    {
+     "src": "images/display/da81b18d784bdfdd.jpg",
+     "alt": "Tropical foliage",
+     "full": "images/full/da81b18d784bdfdd.jpg",
+     "thumb": "images/thumb/da81b18d784bdfdd.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/a69be5e66ae228bb.jpg",
+     "alt": "Seaside botanical mural",
+     "full": "images/full/a69be5e66ae228bb.jpg",
+     "thumb": "images/thumb/a69be5e66ae228bb.jpg",
+     "w": 960,
+     "h": 442
+    },
+    {
+     "src": "images/display/88e673ab807fa244.jpg",
+     "alt": "Multi-level foliage mural",
+     "full": "images/full/88e673ab807fa244.jpg",
+     "thumb": "images/thumb/88e673ab807fa244.jpg",
+     "w": 442,
+     "h": 960
+    },
+    {
+     "src": "images/display/c975fa2f8f4c087f.jpg",
+     "alt": "UV mandala artwork",
+     "full": "images/full/c975fa2f8f4c087f.jpg",
+     "thumb": "images/thumb/c975fa2f8f4c087f.jpg",
+     "w": 719,
+     "h": 960
+    }
+   ],
+   "location": "Phrabaramee Road, Kalim, Patong, Kathu, Phuket 83150, Thailand",
+   "notes": [
+    "Approximate pin just east of Sea Scape House Cafe & Art."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=7.9164654,98.28717",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.9164654,
+    98.28717
+   ],
+   "pinNote": "approximate pin"
+  },
+  {
+   "id": "songkhla",
+   "number": "30",
+   "area": "Songkhla",
+   "title": "Songkhla Street Art",
+   "subtitle": "Songkhla Old Town · Street murals",
+   "hero": {
+    "src": "images/display/c1debb33eaf6c15f.jpg",
+    "alt": "Traditional fishing boat mural",
+    "full": "images/full/c1debb33eaf6c15f.jpg",
+    "thumb": "images/thumb/c1debb33eaf6c15f.jpg",
+    "w": 528,
+    "h": 960
+   },
+   "photos": [
+    {
+     "src": "images/display/c1debb33eaf6c15f.jpg",
+     "alt": "Traditional fishing boat mural",
+     "full": "images/full/c1debb33eaf6c15f.jpg",
+     "thumb": "images/thumb/c1debb33eaf6c15f.jpg",
+     "w": 528,
+     "h": 960
+    },
+    {
+     "src": "images/display/580b1698f2f78675.jpg",
+     "alt": "Chinese opera actress mural",
+     "full": "images/full/580b1698f2f78675.jpg",
+     "thumb": "images/thumb/580b1698f2f78675.jpg",
+     "w": 528,
+     "h": 960
+    }
+   ],
+   "location": "Nakonnai Road, Songkhla",
+   "notes": [
+    "Approximate area pin."
+   ],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Nakhon+Nai+Road+Songkhla",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.1989,
+    100.5927
+   ],
+   "pinNote": "approximate pin"
+  },
+  {
+   "id": "secretcliff",
+   "number": "31",
+   "area": "Karon",
+   "title": "Secret Cliff Resort & Restaurant",
+   "subtitle": "Karon · Resort and restaurant",
+   "hero": {
+    "src": "images/display/8c46f7bb0a86a8ce.jpg",
+    "alt": "Blue octopus boat mural",
+    "full": "images/full/8c46f7bb0a86a8ce.jpg",
+    "thumb": "images/thumb/8c46f7bb0a86a8ce.jpg",
+    "w": 960,
+    "h": 540
+   },
+   "photos": [
+    {
+     "src": "images/display/271057701e21c118.jpg",
+     "alt": "Painted boat lettering",
+     "full": "images/full/271057701e21c118.jpg",
+     "thumb": "images/thumb/271057701e21c118.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/8c46f7bb0a86a8ce.jpg",
+     "alt": "Blue octopus boat mural",
+     "full": "images/full/8c46f7bb0a86a8ce.jpg",
+     "thumb": "images/thumb/8c46f7bb0a86a8ce.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/063291ea093a736a.jpg",
+     "alt": "Jellyfish and bubbles mural",
+     "full": "images/full/063291ea093a736a.jpg",
+     "thumb": "images/thumb/063291ea093a736a.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/dfd265edba4e8692.jpg",
+     "alt": "Octopus counter mural",
+     "full": "images/full/dfd265edba4e8692.jpg",
+     "thumb": "images/thumb/dfd265edba4e8692.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/e29d2ffd0df2ba03.jpg",
+     "alt": "Starfish wall artwork",
+     "full": "images/full/e29d2ffd0df2ba03.jpg",
+     "thumb": "images/thumb/e29d2ffd0df2ba03.jpg",
+     "w": 528,
+     "h": 960
+    },
+    {
+     "src": "images/display/f2ca25effc9f46f7.jpg",
+     "alt": "Painted surfboards",
+     "full": "images/full/f2ca25effc9f46f7.jpg",
+     "thumb": "images/thumb/f2ca25effc9f46f7.jpg",
+     "w": 528,
+     "h": 960
+    },
+    {
+     "src": "images/display/f1f6329ecfc242f8.jpg",
+     "alt": "Marine life wall mural",
+     "full": "images/full/f1f6329ecfc242f8.jpg",
+     "thumb": "images/thumb/f1f6329ecfc242f8.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/030e545610cb3e9e.jpg",
+     "alt": "Tropical flower mural",
+     "full": "images/full/030e545610cb3e9e.jpg",
+     "thumb": "images/thumb/030e545610cb3e9e.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/7af79e142cbd19f7.jpg",
+     "alt": "Tropical leaf corridor mural",
+     "full": "images/full/7af79e142cbd19f7.jpg",
+     "thumb": "images/thumb/7af79e142cbd19f7.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/048919b06c830046.jpg",
+     "alt": "Monstera wall mural",
+     "full": "images/full/048919b06c830046.jpg",
+     "thumb": "images/thumb/048919b06c830046.jpg",
+     "w": 528,
+     "h": 960
+    }
+   ],
+   "location": "707 Patak Road, Karon, Mueang Phuket, Phuket 83100, Thailand",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Secret+Cliff+Resort+%26+Restaurant+Phuket",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.8607483,
+    98.2851594
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "sanaeha",
+   "number": "32",
+   "area": "Phuket Old Town",
+   "title": "Sanaeha Phuket",
+   "subtitle": "Talat Yai · Restaurant and bar",
+   "hero": {
+    "src": "images/display/ba55f4be69a49da9.jpg",
+    "alt": "Courtyard palm murals",
+    "full": "images/full/ba55f4be69a49da9.jpg",
+    "thumb": "images/thumb/ba55f4be69a49da9.jpg",
+    "w": 720,
+    "h": 960
+   },
+   "photos": [
+    {
+     "src": "images/display/ba55f4be69a49da9.jpg",
+     "alt": "Courtyard palm murals",
+     "full": "images/full/ba55f4be69a49da9.jpg",
+     "thumb": "images/thumb/ba55f4be69a49da9.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/3e21f2a46c330759.jpg",
+     "alt": "Botanical passage mural",
+     "full": "images/full/3e21f2a46c330759.jpg",
+     "thumb": "images/thumb/3e21f2a46c330759.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/e2fff005139117cb.jpg",
+     "alt": "Painted tropical palm",
+     "full": "images/full/e2fff005139117cb.jpg",
+     "thumb": "images/thumb/e2fff005139117cb.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/f3261f6e590db0a6.jpg",
+     "alt": "Abstract restroom mural",
+     "full": "images/full/f3261f6e590db0a6.jpg",
+     "thumb": "images/thumb/f3261f6e590db0a6.jpg",
+     "w": 720,
+     "h": 960
+    }
+   ],
+   "location": "21 Ratsada Rd, Talat Yai, Mueang Phuket, Phuket 83000, Thailand",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=7.883192,98.388665",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.883192,
+    98.388665
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "phukettown",
+   "number": "33",
+   "area": "Phuket Town",
+   "title": "Phuket Town (general area)",
+   "subtitle": "Multiple projects · Approximate pin",
+   "hero": {
+    "src": "images/display/9733b9ad43e7c003.jpg",
+    "alt": "Bread and wheat mural",
+    "full": "images/full/9733b9ad43e7c003.jpg",
+    "thumb": "images/thumb/9733b9ad43e7c003.jpg",
+    "w": 960,
+    "h": 540
+   },
+   "photos": [
+    {
+     "src": "images/display/9733b9ad43e7c003.jpg",
+     "alt": "Bread and wheat mural",
+     "full": "images/full/9733b9ad43e7c003.jpg",
+     "thumb": "images/thumb/9733b9ad43e7c003.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/7c3324f5ac97cf9e.jpg",
+     "alt": "Thai culture mural",
+     "full": "images/full/7c3324f5ac97cf9e.jpg",
+     "thumb": "images/thumb/7c3324f5ac97cf9e.jpg",
+     "w": 1080,
+     "h": 729
+    },
+    {
+     "src": "images/display/541d41e1eb5fc475.jpg",
+     "alt": "Corner Bar cocktail artwork",
+     "full": "images/full/541d41e1eb5fc475.jpg",
+     "thumb": "images/thumb/541d41e1eb5fc475.jpg",
+     "w": 960,
+     "h": 721
+    },
+    {
+     "src": "images/display/56352684099a3f8c.jpg",
+     "alt": "Corner Bar interior",
+     "full": "images/full/56352684099a3f8c.jpg",
+     "thumb": "images/thumb/56352684099a3f8c.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/cda340d0bf13c0cd.jpg",
+     "alt": "Dental clinic murals",
+     "full": "images/full/cda340d0bf13c0cd.jpg",
+     "thumb": "images/thumb/cda340d0bf13c0cd.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/a0ffbd010a536696.jpg",
+     "alt": "Playground mural",
+     "full": "images/full/a0ffbd010a536696.jpg",
+     "thumb": "images/thumb/a0ffbd010a536696.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/fe808c0bde1b79e8.jpg",
+     "alt": "Bedtime mural",
+     "full": "images/full/fe808c0bde1b79e8.jpg",
+     "thumb": "images/thumb/fe808c0bde1b79e8.jpg",
+     "w": 960,
+     "h": 960
+    },
+    {
+     "src": "images/display/18e61769bbf9361e.jpg",
+     "alt": "Lotus pond mural",
+     "full": "images/full/18e61769bbf9361e.jpg",
+     "thumb": "images/thumb/18e61769bbf9361e.jpg",
+     "w": 960,
+     "h": 757
+    },
+    {
+     "src": "images/display/a3253d648bc1b34a.jpg",
+     "alt": "Floral arch mural",
+     "full": "images/full/a3253d648bc1b34a.jpg",
+     "thumb": "images/thumb/a3253d648bc1b34a.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/2973d5e893c8683b.jpg",
+     "alt": "Bon Café & bar mural",
+     "full": "images/full/2973d5e893c8683b.jpg",
+     "thumb": "images/thumb/2973d5e893c8683b.jpg",
+     "w": 960,
+     "h": 429
+    },
+    {
+     "src": "images/display/19c79581327334b9.webp",
+     "alt": "Tropical foliage restaurant mural",
+     "w": 2048,
+     "h": 921
+    },
+    {
+     "src": "images/display/e444b490f3336aa7.jpg",
+     "alt": "Fill Café coffee logo",
+     "full": "images/full/e444b490f3336aa7.jpg",
+     "thumb": "images/thumb/e444b490f3336aa7.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/f2d5beee16a32919.jpg",
+     "alt": "Fill Café coffee logo angled view",
+     "full": "images/full/f2d5beee16a32919.jpg",
+     "thumb": "images/thumb/f2d5beee16a32919.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/f6160f195c274383.jpg",
+     "alt": "Fill Café live music mural",
+     "full": "images/full/f6160f195c274383.jpg",
+     "thumb": "images/thumb/f6160f195c274383.jpg",
+     "w": 960,
+     "h": 384
+    },
+    {
+     "src": "images/display/bc0fdd461c43a97b.jpg",
+     "alt": "Fill Café wine and music mural",
+     "full": "images/full/bc0fdd461c43a97b.jpg",
+     "thumb": "images/thumb/bc0fdd461c43a97b.jpg",
+     "w": 960,
+     "h": 442
+    },
+    {
+     "src": "images/display/9ee2cf16f661a7e1.jpg",
+     "alt": "Tropical beach and palm tree mural",
+     "full": "images/full/9ee2cf16f661a7e1.jpg",
+     "thumb": "images/thumb/9ee2cf16f661a7e1.jpg",
+     "w": 960,
+     "h": 707
+    }
+   ],
+   "location": "Phuket Town, Mueang Phuket, Phuket 83000, Thailand (general area only)",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=7.8848,98.3892",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.8848,
+    98.3892
+   ],
+   "pinNote": "general area"
+  },
+  {
+   "id": "phiphi",
+   "number": "34",
+   "area": "Phi Phi Island",
+   "title": "Phi Phi Island (general area)",
+   "subtitle": "The Cock Chicken and Rum · Approximate pin",
+   "hero": {
+    "src": "images/display/495fbde79fa2e1f0.jpg",
+    "alt": "The Cock Chicken and Rum artwork",
+    "full": "images/full/495fbde79fa2e1f0.jpg",
+    "thumb": "images/thumb/495fbde79fa2e1f0.jpg",
+    "w": 568,
+    "h": 574
+   },
+   "photos": [
+    {
+     "src": "images/display/495fbde79fa2e1f0.jpg",
+     "alt": "The Cock Chicken and Rum artwork",
+     "full": "images/full/495fbde79fa2e1f0.jpg",
+     "thumb": "images/thumb/495fbde79fa2e1f0.jpg",
+     "w": 568,
+     "h": 574
+    }
+   ],
+   "location": "Ko Phi Phi Don, Ao Nang, Mueang Krabi, Krabi, Thailand (general area only)",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=7.740,98.772",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.74,
+    98.772
+   ],
+   "pinNote": "general area"
+  },
+  {
+   "id": "patonggeneral",
+   "number": "35",
+   "area": "Patong",
+   "title": "Patong (general area)",
+   "subtitle": "Astronaut and Einstein murals · Approximate pin",
+   "hero": {
+    "src": "images/display/79d25cdabcdc5d8e.jpg",
+    "alt": "Astronaut mural",
+    "full": "images/full/79d25cdabcdc5d8e.jpg",
+    "thumb": "images/thumb/79d25cdabcdc5d8e.jpg",
+    "w": 960,
+    "h": 878
+   },
+   "photos": [
+    {
+     "src": "images/display/79d25cdabcdc5d8e.jpg",
+     "alt": "Patong mural photograph 1",
+     "full": "images/full/79d25cdabcdc5d8e.jpg",
+     "thumb": "images/thumb/79d25cdabcdc5d8e.jpg",
+     "w": 960,
+     "h": 878
+    },
+    {
+     "src": "images/display/5f9b1aa48270f95c.jpg",
+     "alt": "Patong mural photograph 2",
+     "full": "images/full/5f9b1aa48270f95c.jpg",
+     "thumb": "images/thumb/5f9b1aa48270f95c.jpg",
+     "w": 960,
+     "h": 960
+    },
+    {
+     "src": "images/display/9eeae1b981dddb7b.jpg",
+     "alt": "Patong mural photograph 3",
+     "full": "images/full/9eeae1b981dddb7b.jpg",
+     "thumb": "images/thumb/9eeae1b981dddb7b.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/76efa94d76fb15cb.jpg",
+     "alt": "Patong mural photograph 4",
+     "full": "images/full/76efa94d76fb15cb.jpg",
+     "thumb": "images/thumb/76efa94d76fb15cb.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/26f95e412db90075.jpg",
+     "alt": "Patong mural photograph 5",
+     "full": "images/full/26f95e412db90075.jpg",
+     "thumb": "images/thumb/26f95e412db90075.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/7bbbc2783c36f051.jpg",
+     "alt": "Patong mural photograph 6",
+     "full": "images/full/7bbbc2783c36f051.jpg",
+     "thumb": "images/thumb/7bbbc2783c36f051.jpg",
+     "w": 960,
+     "h": 960
+    },
+    {
+     "src": "images/display/4dd69938cc29a9c6.jpg",
+     "alt": "Patong mural photograph 7",
+     "full": "images/full/4dd69938cc29a9c6.jpg",
+     "thumb": "images/thumb/4dd69938cc29a9c6.jpg",
+     "w": 960,
+     "h": 571
+    },
+    {
+     "src": "images/display/e347b94ece2fb420.jpg",
+     "alt": "Patong mural photograph 8",
+     "full": "images/full/e347b94ece2fb420.jpg",
+     "thumb": "images/thumb/e347b94ece2fb420.jpg",
+     "w": 960,
+     "h": 720
+    }
+   ],
+   "location": "Patong, Kathu, Phuket, Thailand (general area only)",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=7.893,98.296",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.893,
+    98.296
+   ],
+   "pinNote": "general area"
+  },
+  {
+   "id": "orchidacea",
+   "number": "36",
+   "area": "Kata",
+   "title": "Orchidacea Resort",
+   "subtitle": "Marine life and tropical wildlife murals",
+   "hero": {
+    "src": "images/display/03acc49e247ab1ae.jpg",
+    "alt": "Orchidacea Resort wildlife murals",
+    "full": "images/full/03acc49e247ab1ae.jpg",
+    "thumb": "images/thumb/03acc49e247ab1ae.jpg",
+    "w": 960,
+    "h": 442
+   },
+   "photos": [
+    {
+     "src": "images/display/03acc49e247ab1ae.jpg",
+     "alt": "Orchidacea Resort mural photograph 1",
+     "full": "images/full/03acc49e247ab1ae.jpg",
+     "thumb": "images/thumb/03acc49e247ab1ae.jpg",
+     "w": 960,
+     "h": 442
+    },
+    {
+     "src": "images/display/5c69888edef07d12.jpg",
+     "alt": "Orchidacea Resort mural photograph 2",
+     "full": "images/full/5c69888edef07d12.jpg",
+     "thumb": "images/thumb/5c69888edef07d12.jpg",
+     "w": 960,
+     "h": 442
+    }
+   ],
+   "location": "210 Khoktanod Road, Kata Beach, Karon, Mueang Phuket, Phuket 83100, Thailand",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=7.8120327,98.2986838",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.8120327,
+    98.2986838
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "longlay",
+   "number": "37",
+   "area": "Rawai",
+   "title": "Longlay Rawai Seafood",
+   "subtitle": "Seafood and food illustrations on wooden panels",
+   "hero": {
+    "src": "images/display/5a3b126487be7d24.jpg",
+    "alt": "Longlay Rawai Seafood seafood illustrations",
+    "full": "images/full/5a3b126487be7d24.jpg",
+    "thumb": "images/thumb/5a3b126487be7d24.jpg",
+    "w": 960,
+    "h": 443
+   },
+   "photos": [
+    {
+     "src": "images/display/5a3b126487be7d24.jpg",
+     "alt": "Longlay Rawai Seafood artwork photograph 1",
+     "full": "images/full/5a3b126487be7d24.jpg",
+     "thumb": "images/thumb/5a3b126487be7d24.jpg",
+     "w": 960,
+     "h": 443
+    },
+    {
+     "src": "images/display/560af51ea5662cc2.jpg",
+     "alt": "Longlay Rawai Seafood artwork photograph 2",
+     "full": "images/full/560af51ea5662cc2.jpg",
+     "thumb": "images/thumb/560af51ea5662cc2.jpg",
+     "w": 960,
+     "h": 443
+    },
+    {
+     "src": "images/display/ded8b32e705edf8c.jpg",
+     "alt": "Longlay Rawai Seafood artwork photograph 3",
+     "full": "images/full/ded8b32e705edf8c.jpg",
+     "thumb": "images/thumb/ded8b32e705edf8c.jpg",
+     "w": 960,
+     "h": 443
+    }
+   ],
+   "location": "1/8 Moo 2, Wiset Road, Rawai, Mueang Phuket, Phuket 83130, Thailand. Approximate pin near seafood market.",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=Longlay+Rawai+Seafood&query_place_id=ChIJjbn3C-wpUDARc58vZvzklOE",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.77572,
+    98.3288
+   ],
+   "pinNote": "approximate pin"
+  },
+  {
+   "id": "kathugeneral",
+   "number": "38",
+   "area": "Kathu",
+   "title": "Kathu (general area)",
+   "subtitle": "Multiple mural projects",
+   "hero": {
+    "src": "images/display/2a43eaa2ed34245c.jpg",
+    "alt": "Kathu murals",
+    "full": "images/full/2a43eaa2ed34245c.jpg",
+    "thumb": "images/thumb/2a43eaa2ed34245c.jpg",
+    "w": 960,
+    "h": 960
+   },
+   "photos": [
+    {
+     "src": "images/display/2a43eaa2ed34245c.jpg",
+     "alt": "Kathu artwork photograph 1",
+     "full": "images/full/2a43eaa2ed34245c.jpg",
+     "thumb": "images/thumb/2a43eaa2ed34245c.jpg",
+     "w": 960,
+     "h": 960
+    },
+    {
+     "src": "images/display/7a853caf148fd82a.jpg",
+     "alt": "Kathu artwork photograph 2",
+     "full": "images/full/7a853caf148fd82a.jpg",
+     "thumb": "images/thumb/7a853caf148fd82a.jpg",
+     "w": 960,
+     "h": 442
+    },
+    {
+     "src": "images/display/c5a5f9c37a4725dc.jpg",
+     "alt": "Kathu artwork photograph 3",
+     "full": "images/full/c5a5f9c37a4725dc.jpg",
+     "thumb": "images/thumb/c5a5f9c37a4725dc.jpg",
+     "w": 960,
+     "h": 442
+    },
+    {
+     "src": "images/display/f10fb6a7fb957079.jpg",
+     "alt": "Kathu artwork photograph 4",
+     "full": "images/full/f10fb6a7fb957079.jpg",
+     "thumb": "images/thumb/f10fb6a7fb957079.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/01b3c346faf90a92.jpg",
+     "alt": "Kathu artwork photograph 5",
+     "full": "images/full/01b3c346faf90a92.jpg",
+     "thumb": "images/thumb/01b3c346faf90a92.jpg",
+     "w": 960,
+     "h": 442
+    },
+    {
+     "src": "images/display/c0579a85695b7234.jpg",
+     "alt": "Kathu artwork photograph 6",
+     "full": "images/full/c0579a85695b7234.jpg",
+     "thumb": "images/thumb/c0579a85695b7234.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/553c0660132d884d.jpg",
+     "alt": "Kathu artwork photograph 7",
+     "full": "images/full/553c0660132d884d.jpg",
+     "thumb": "images/thumb/553c0660132d884d.jpg",
+     "w": 528,
+     "h": 960
+    }
+   ],
+   "location": "Kathu, Kathu District, Phuket, Thailand. General area pin; individual mural addresses unverified.",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=7.9107,98.33376",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.9107,
+    98.33376
+   ],
+   "pinNote": "general area"
+  },
+  {
+   "id": "bangklam",
+   "number": "39",
+   "area": "Songkhla",
+   "title": "Bang Klam District (general area)",
+   "subtitle": "Public art and illusion murals",
+   "hero": {
+    "src": "images/display/117fc34fb979b7fc.jpg",
+    "alt": "Bang Klam murals",
+    "full": "images/full/117fc34fb979b7fc.jpg",
+    "thumb": "images/thumb/117fc34fb979b7fc.jpg",
+    "w": 960,
+    "h": 720
+   },
+   "photos": [
+    {
+     "src": "images/display/117fc34fb979b7fc.jpg",
+     "alt": "Bang Klam artwork photograph 1",
+     "full": "images/full/117fc34fb979b7fc.jpg",
+     "thumb": "images/thumb/117fc34fb979b7fc.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/faca7943542dfed2.jpg",
+     "alt": "Bang Klam artwork photograph 2",
+     "full": "images/full/faca7943542dfed2.jpg",
+     "thumb": "images/thumb/faca7943542dfed2.jpg",
+     "w": 528,
+     "h": 960
+    },
+    {
+     "src": "images/display/534e5376d2c84ac6.jpg",
+     "alt": "Bang Klam artwork photograph 3",
+     "full": "images/full/534e5376d2c84ac6.jpg",
+     "thumb": "images/thumb/534e5376d2c84ac6.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/c099ed76a3cc4493.jpg",
+     "alt": "Bang Klam artwork photograph 4",
+     "full": "images/full/c099ed76a3cc4493.jpg",
+     "thumb": "images/thumb/c099ed76a3cc4493.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/5ffa9d207c441929.jpg",
+     "alt": "Bang Klam artwork photograph 5",
+     "full": "images/full/5ffa9d207c441929.jpg",
+     "thumb": "images/thumb/5ffa9d207c441929.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/bcfb6815542efee3.jpg",
+     "alt": "Bang Klam artwork photograph 6",
+     "full": "images/full/bcfb6815542efee3.jpg",
+     "thumb": "images/thumb/bcfb6815542efee3.jpg",
+     "w": 720,
+     "h": 960
+    }
+   ],
+   "location": "Bang Klam District, Songkhla 90110, Thailand. General area pin; exact artwork site unverified.",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=7.08917,100.41083",
+     "primary": true
+    }
+   ],
+   "coords": [
+    7.08917,
+    100.41083
+   ],
+   "pinNote": "general area"
+  },
+  {
+   "id": "khiansa",
+   "number": "40",
+   "area": "Surat Thani",
+   "title": "Khian Sa District (general area)",
+   "subtitle": "Chinatown and tuk-tuk murals",
+   "hero": {
+    "src": "images/display/f0b1ff189981a779.jpg",
+    "alt": "Khian Sa Chinatown mural",
+    "full": "images/full/f0b1ff189981a779.jpg",
+    "thumb": "images/thumb/f0b1ff189981a779.jpg",
+    "w": 960,
+    "h": 720
+   },
+   "photos": [
+    {
+     "src": "images/display/f0b1ff189981a779.jpg",
+     "alt": "Khian Sa artwork photograph 1",
+     "full": "images/full/f0b1ff189981a779.jpg",
+     "thumb": "images/thumb/f0b1ff189981a779.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/9fb9ea9fedc6fe72.jpg",
+     "alt": "Khian Sa artwork photograph 2",
+     "full": "images/full/9fb9ea9fedc6fe72.jpg",
+     "thumb": "images/thumb/9fb9ea9fedc6fe72.jpg",
+     "w": 960,
+     "h": 540
+    }
+   ],
+   "location": "Khian Sa District, Surat Thani 84260, Thailand. General area pin; exact artwork site unverified.",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=8.84083,99.19417",
+     "primary": true
+    }
+   ],
+   "coords": [
+    8.84083,
+    99.19417
+   ],
+   "pinNote": "general area"
+  },
+  {
+   "id": "phuketcitygate",
+   "number": "41",
+   "area": "Thalang",
+   "title": "Phuket City Gate",
+   "subtitle": "Phuket Gateway · Painted turtle eggs",
+   "hero": {
+    "src": "images/display/9b02c89db2ee4e8e.jpg",
+    "alt": "Painted turtle eggs at Phuket City Gate",
+    "full": "images/full/9b02c89db2ee4e8e.jpg",
+    "thumb": "images/thumb/9b02c89db2ee4e8e.jpg",
+    "w": 960,
+    "h": 720
+   },
+   "photos": [
+    {
+     "src": "images/display/9b02c89db2ee4e8e.jpg",
+     "alt": "Turtle egg artwork photograph 1",
+     "full": "images/full/9b02c89db2ee4e8e.jpg",
+     "thumb": "images/thumb/9b02c89db2ee4e8e.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/9ca5c654ce0c0d4a.jpg",
+     "alt": "Turtle egg artwork photograph 2",
+     "full": "images/full/9ca5c654ce0c0d4a.jpg",
+     "thumb": "images/thumb/9ca5c654ce0c0d4a.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/823d5377a298653d.jpg",
+     "alt": "Turtle egg artwork photograph 3",
+     "full": "images/full/823d5377a298653d.jpg",
+     "thumb": "images/thumb/823d5377a298653d.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/76a215e68dd25214.jpg",
+     "alt": "Turtle egg artwork photograph 4",
+     "full": "images/full/76a215e68dd25214.jpg",
+     "thumb": "images/thumb/76a215e68dd25214.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/e104ae4368b700e7.jpg",
+     "alt": "Turtle egg artwork photograph 5",
+     "full": "images/full/e104ae4368b700e7.jpg",
+     "thumb": "images/thumb/e104ae4368b700e7.jpg",
+     "w": 960,
+     "h": 720
+    }
+   ],
+   "location": "57MX+Q53, Mai Khao, Thalang District, Phuket 83110, Thailand.",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=8.1843875,98.2978906",
+     "primary": true
+    }
+   ],
+   "coords": [
+    8.1843875,
+    98.2978906
+   ],
+   "pinNote": ""
+  },
+  {
+   "id": "sabayoi",
+   "number": "42",
+   "area": "Songkhla",
+   "title": "Saba Yoi District (general area)",
+   "subtitle": "Coffee heritage mural · Approximate pin",
+   "hero": {
+    "src": "images/display/3e0bf135891bb522.jpg",
+    "alt": "Saba Yoi Robusta coffee heritage mural",
+    "full": "images/full/3e0bf135891bb522.jpg",
+    "thumb": "images/thumb/3e0bf135891bb522.jpg",
+    "w": 720,
+    "h": 960
+   },
+   "photos": [
+    {
+     "src": "images/display/3e0bf135891bb522.jpg",
+     "alt": "Saba Yoi Robusta coffee heritage mural",
+     "full": "images/full/3e0bf135891bb522.jpg",
+     "thumb": "images/thumb/3e0bf135891bb522.jpg",
+     "w": 720,
+     "h": 960
+    }
+   ],
+   "location": "Saba Yoi District, Songkhla 90210, Thailand. General area pin; exact mural site unverified.",
+   "notes": [],
+   "links": [
+    {
+     "label": "Open in Google Maps",
+     "href": "https://www.google.com/maps/search/?api=1&query=6.6175,100.95189",
+     "primary": true
+    }
+   ],
+   "coords": [
+    6.6175,
+    100.95189
+   ],
+   "pinNote": "general area"
+  }
+ ],
+ "galleries": [
+  {
+   "id": "home-murals",
+   "title": "Home Murals",
+   "photos": [
+    {
+     "src": "images/display/9a24f907355c044f.jpg",
+     "alt": "Floral hotel room",
+     "full": "images/full/9a24f907355c044f.jpg",
+     "thumb": "images/thumb/9a24f907355c044f.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/7c4646d9f75c738d.jpg",
+     "alt": "Desert landscape",
+     "full": "images/full/7c4646d9f75c738d.jpg",
+     "thumb": "images/thumb/7c4646d9f75c738d.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/f1c8be427d357742.jpg",
+     "alt": "Lanterns at sunset",
+     "full": "images/full/f1c8be427d357742.jpg",
+     "thumb": "images/thumb/f1c8be427d357742.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/a3ab7d61472d75b2.jpg",
+     "alt": "Blue Moroccan architecture",
+     "full": "images/full/a3ab7d61472d75b2.jpg",
+     "thumb": "images/thumb/a3ab7d61472d75b2.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/345fcfbd95a153bb.jpg",
+     "alt": "Goldfish hotel mural",
+     "full": "images/full/345fcfbd95a153bb.jpg",
+     "thumb": "images/thumb/345fcfbd95a153bb.jpg",
+     "w": 528,
+     "h": 960
+    },
+    {
+     "src": "images/display/f85e931351b69de1.jpg",
+     "alt": "Coastal palm leaves",
+     "full": "images/full/f85e931351b69de1.jpg",
+     "thumb": "images/thumb/f85e931351b69de1.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/648ecaf2ebb3a6e5.jpg",
+     "alt": "Floral bedroom",
+     "full": "images/full/648ecaf2ebb3a6e5.jpg",
+     "thumb": "images/thumb/648ecaf2ebb3a6e5.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/b8d7804dccf7504e.jpg",
+     "alt": "Grapevine mural",
+     "full": "images/full/b8d7804dccf7504e.jpg",
+     "thumb": "images/thumb/b8d7804dccf7504e.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/6a4989ec96d16786.jpg",
+     "alt": "Tropical foliage",
+     "full": "images/full/6a4989ec96d16786.jpg",
+     "thumb": "images/thumb/6a4989ec96d16786.jpg",
+     "w": 960,
+     "h": 719
+    },
+    {
+     "src": "images/display/54b109e1558a8272.jpg",
+     "alt": "Island landscape — in progress",
+     "full": "images/full/54b109e1558a8272.jpg",
+     "thumb": "images/thumb/54b109e1558a8272.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/79bae6c911acfb53.jpg",
+     "alt": "Island landscape",
+     "full": "images/full/79bae6c911acfb53.jpg",
+     "thumb": "images/thumb/79bae6c911acfb53.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/4e0703bece556d5b.jpg",
+     "alt": "Cherry blossoms",
+     "full": "images/full/4e0703bece556d5b.jpg",
+     "thumb": "images/thumb/4e0703bece556d5b.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/bf05d850e16853f6.jpg",
+     "alt": "Poolside beach mural",
+     "full": "images/full/bf05d850e16853f6.jpg",
+     "thumb": "images/thumb/bf05d850e16853f6.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/ed2ecb8dc346ef0e.jpg",
+     "alt": "Lotus mural",
+     "full": "images/full/ed2ecb8dc346ef0e.jpg",
+     "thumb": "images/thumb/ed2ecb8dc346ef0e.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/02d66b49b4cdbbe5.jpg",
+     "alt": "Lotus mural — detail",
+     "full": "images/full/02d66b49b4cdbbe5.jpg",
+     "thumb": "images/thumb/02d66b49b4cdbbe5.jpg",
+     "w": 960,
+     "h": 720
+    }
+   ]
+  },
+  {
+   "id": "portraits",
+   "title": "Portraits",
+   "photos": [
+    {
+     "src": "images/display/e0d6864442fcb648.jpg",
+     "alt": "Portrait 1",
+     "full": "images/full/e0d6864442fcb648.jpg",
+     "thumb": "images/thumb/e0d6864442fcb648.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/5e89f222ecbfbf32.jpg",
+     "alt": "Portrait 2",
+     "full": "images/full/5e89f222ecbfbf32.jpg",
+     "thumb": "images/thumb/5e89f222ecbfbf32.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/d451afa741e6fcec.jpg",
+     "alt": "Portrait 3",
+     "full": "images/full/d451afa741e6fcec.jpg",
+     "thumb": "images/thumb/d451afa741e6fcec.jpg",
+     "w": 206,
+     "h": 206
+    },
+    {
+     "src": "images/display/ec50391feebf799c.jpg",
+     "alt": "Portrait 4",
+     "full": "images/full/ec50391feebf799c.jpg",
+     "thumb": "images/thumb/ec50391feebf799c.jpg",
+     "w": 719,
+     "h": 960
+    },
+    {
+     "src": "images/display/6bad4b78d51c2b9e.jpg",
+     "alt": "Portrait 5",
+     "full": "images/full/6bad4b78d51c2b9e.jpg",
+     "thumb": "images/thumb/6bad4b78d51c2b9e.jpg",
+     "w": 480,
+     "h": 640
+    },
+    {
+     "src": "images/display/f498fd4bb964a309.jpg",
+     "alt": "Portrait 6",
+     "full": "images/full/f498fd4bb964a309.jpg",
+     "thumb": "images/thumb/f498fd4bb964a309.jpg",
+     "w": 960,
+     "h": 540
+    },
+    {
+     "src": "images/display/2521e672169bf8fb.jpg",
+     "alt": "Portrait 7",
+     "full": "images/full/2521e672169bf8fb.jpg",
+     "thumb": "images/thumb/2521e672169bf8fb.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/c0adcf89f20b86f5.jpg",
+     "alt": "Portrait 8",
+     "full": "images/full/c0adcf89f20b86f5.jpg",
+     "thumb": "images/thumb/c0adcf89f20b86f5.jpg",
+     "w": 540,
+     "h": 960
+    },
+    {
+     "src": "images/display/b38e35e2638adada.jpg",
+     "alt": "Portrait 9",
+     "full": "images/full/b38e35e2638adada.jpg",
+     "thumb": "images/thumb/b38e35e2638adada.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/01e8d0c581e3c233.jpg",
+     "alt": "Portrait 10",
+     "full": "images/full/01e8d0c581e3c233.jpg",
+     "thumb": "images/thumb/01e8d0c581e3c233.jpg",
+     "w": 707,
+     "h": 960
+    },
+    {
+     "src": "images/display/001a2b45cd3830e5.jpg",
+     "alt": "Portrait 11",
+     "full": "images/full/001a2b45cd3830e5.jpg",
+     "thumb": "images/thumb/001a2b45cd3830e5.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/2a2b1fec8d83c65e.jpg",
+     "alt": "Portrait 12",
+     "full": "images/full/2a2b1fec8d83c65e.jpg",
+     "thumb": "images/thumb/2a2b1fec8d83c65e.jpg",
+     "w": 960,
+     "h": 720
+    },
+    {
+     "src": "images/display/d2e52476067f420d.jpg",
+     "alt": "Portrait 13",
+     "full": "images/full/d2e52476067f420d.jpg",
+     "thumb": "images/thumb/d2e52476067f420d.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/36c0932d67df8cb3.jpg",
+     "alt": "Portrait 14",
+     "full": "images/full/36c0932d67df8cb3.jpg",
+     "thumb": "images/thumb/36c0932d67df8cb3.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/59353d8304749aa9.jpg",
+     "alt": "Portrait 15",
+     "full": "images/full/59353d8304749aa9.jpg",
+     "thumb": "images/thumb/59353d8304749aa9.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/5d3361cea816adeb.jpg",
+     "alt": "Portrait 16",
+     "full": "images/full/5d3361cea816adeb.jpg",
+     "thumb": "images/thumb/5d3361cea816adeb.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/c746a9c70785a74c.jpg",
+     "alt": "Portrait 17",
+     "full": "images/full/c746a9c70785a74c.jpg",
+     "thumb": "images/thumb/c746a9c70785a74c.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/2ba46ae08003f1c6.jpg",
+     "alt": "Portrait 18",
+     "full": "images/full/2ba46ae08003f1c6.jpg",
+     "thumb": "images/thumb/2ba46ae08003f1c6.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/063d62edeb47ee8a.jpg",
+     "alt": "Portrait 19",
+     "full": "images/full/063d62edeb47ee8a.jpg",
+     "thumb": "images/thumb/063d62edeb47ee8a.jpg",
+     "w": 692,
+     "h": 960
+    },
+    {
+     "src": "images/display/1050918cf806f7fa.jpg",
+     "alt": "Portrait 20",
+     "full": "images/full/1050918cf806f7fa.jpg",
+     "thumb": "images/thumb/1050918cf806f7fa.jpg",
+     "w": 631,
+     "h": 960
+    },
+    {
+     "src": "images/display/16c7f79f617a1a07.jpg",
+     "alt": "Portrait 21",
+     "full": "images/full/16c7f79f617a1a07.jpg",
+     "thumb": "images/thumb/16c7f79f617a1a07.jpg",
+     "w": 653,
+     "h": 960
+    },
+    {
+     "src": "images/display/5422b3c721db73d3.jpg",
+     "alt": "Portrait 22",
+     "full": "images/full/5422b3c721db73d3.jpg",
+     "thumb": "images/thumb/5422b3c721db73d3.jpg",
+     "w": 669,
+     "h": 960
+    },
+    {
+     "src": "images/display/fe1b41d5ad729f2c.jpg",
+     "alt": "Portrait 23",
+     "full": "images/full/fe1b41d5ad729f2c.jpg",
+     "thumb": "images/thumb/fe1b41d5ad729f2c.jpg",
+     "w": 665,
+     "h": 960
+    },
+    {
+     "src": "images/display/2324c28edfcdd0b8.jpg",
+     "alt": "Portrait 24",
+     "full": "images/full/2324c28edfcdd0b8.jpg",
+     "thumb": "images/thumb/2324c28edfcdd0b8.jpg",
+     "w": 675,
+     "h": 960
+    },
+    {
+     "src": "images/display/a37505904efb437c.jpg",
+     "alt": "Portrait 25",
+     "full": "images/full/a37505904efb437c.jpg",
+     "thumb": "images/thumb/a37505904efb437c.jpg",
+     "w": 960,
+     "h": 712
+    },
+    {
+     "src": "images/display/5563a7deb68f6a6f.jpg",
+     "alt": "Portrait 26",
+     "full": "images/full/5563a7deb68f6a6f.jpg",
+     "thumb": "images/thumb/5563a7deb68f6a6f.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/350c8df93e68bb9b.jpg",
+     "alt": "Portrait 27",
+     "full": "images/full/350c8df93e68bb9b.jpg",
+     "thumb": "images/thumb/350c8df93e68bb9b.jpg",
+     "w": 960,
+     "h": 701
+    },
+    {
+     "src": "images/display/cb66893d95b909bf.jpg",
+     "alt": "Portrait 28",
+     "full": "images/full/cb66893d95b909bf.jpg",
+     "thumb": "images/thumb/cb66893d95b909bf.jpg",
+     "w": 720,
+     "h": 960
+    },
+    {
+     "src": "images/display/5ae4b91eeb8801bd.jpg",
+     "alt": "Portrait 29",
+     "full": "images/full/5ae4b91eeb8801bd.jpg",
+     "thumb": "images/thumb/5ae4b91eeb8801bd.jpg",
+     "w": 691,
+     "h": 960
+    },
+    {
+     "src": "images/display/6451c1165f490635.jpg",
+     "alt": "Portrait 30",
+     "full": "images/full/6451c1165f490635.jpg",
+     "thumb": "images/thumb/6451c1165f490635.jpg",
+     "w": 663,
+     "h": 960
+    }
+   ]
+  }
+ ],
+ "footer": {
+  "tag": "Murals · Portraits · Custom Artwork | Phuket, Thailand",
+  "notes": [
+   "© 2026 Blue C Art. All rights reserved in content owned by Blue C Art. Other rights remain with their respective holders.",
+   "Portfolio only. Venue references do not imply endorsement. Locations and artwork availability may change. Basemap: Esri and contributors."
+  ]
+ },
+ "legal": [
+  {
+   "id": "privacy-policy",
+   "title": "Privacy Policy",
+   "html": "<p>Last updated: 14 December 2026</p><h3>Who is responsible</h3><p>Blue C Art, Phuket, Thailand. Contact Gak at <a href=\"mailto:allartphuket@gmail.com\">allartphuket@gmail.com</a>, 090-170-7691 or LINE: gak40 for privacy enquiries.</p><h3>Information and purposes</h3><p>This portfolio has no built-in accounts, checkout, enquiry form, advertising pixels or analytics scripts. Hosting and external services may receive IP addresses, browser details, request times and technical information to deliver and secure the site. If you contact us, your contact details, messages and project information may be used to answer enquiries and arrange or fulfil commissions. Portfolio photographs and portraits may contain identifiable people or property.</p><h3>Legal grounds</h3><p>Processing must have an applicable lawful basis: steps requested before a contract or performance of a contract for commissions, legitimate interests for necessary security and appropriate portfolio publication where balanced against individual rights, legal obligations where applicable, or consent where required. Providing enquiry details is voluntary, but without necessary information we may be unable to respond or undertake a commission.</p><h3>External services and cookies</h3><p>The interactive map uses Esri map tiles and Leaflet loaded through jsDelivr. These services receive technical requests when the page loads. External links include Google Maps, Facebook and venue websites; contacting us through LINE or email also uses third-party services. Their own privacy terms apply. This page does not itself set cookies or use local storage; hosting or external providers may use their own technologies. <a href=\"https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement\" target=\"_blank\" rel=\"noopener noreferrer\">Esri privacy</a> · <a href=\"https://www.jsdelivr.com/terms/privacy-policy\" target=\"_blank\" rel=\"noopener noreferrer\">jsDelivr privacy</a>.</p><h3>Sharing, transfers and retention</h3><p>Information may be handled by hosting, mapping, communications and technical service providers, or disclosed where legally required. Providers may operate outside Thailand; applicable transfer safeguards must be used. Information should be retained only as needed for the stated purposes, contractual or legal obligations and legitimate claims, then deleted or anonymised. Provider log retention depends on the hosting and service configuration.</p><h3>Your rights</h3><p>Under applicable Thai data protection law you may request access, correction, deletion, restriction, portability or objection, withdraw consent where processing relies on it, and complain to the competent Personal Data Protection Committee authority. Contact us using the details above to exercise these rights or request review of an identifiable image. Identity verification may be necessary.</p>"
+  },
+  {
+   "id": "terms-of-use",
+   "title": "Terms of Use",
+   "html": "<p>This website is an artistic portfolio and enquiry channel, not an online store. Any commission, price, payment, cancellation or delivery terms are agreed separately.</p><h3>Locations and access</h3><p>Map pins and venue details are for general reference; some are approximate. Artwork may have changed or been removed. No permission to enter private property, schools or restricted areas is granted. Confirm access with the property owner.</p><h3>Independent portfolio</h3><p>Venue names, logos and links identify past artwork locations and do not imply current sponsorship, affiliation or endorsement. Images are presented to document artistic work, not to encourage purchase or consumption of alcohol, cannabis or other regulated products. External sites are operated independently.</p><h3>Accuracy and liability</h3><p>Information is provided for general reference without a guarantee of accuracy or availability. To the extent permitted by law, Blue C Art is not responsible for losses arising from reliance on outdated location information or independent external services. Nothing in these terms excludes mandatory consumer rights or liability that cannot lawfully be excluded. Applicable Thai law governs, subject to mandatory rights under other applicable laws.</p>"
+  },
+  {
+   "id": "copyright-policy",
+   "title": "Copyright & Permissions",
+   "html": "<p>Copyright in artworks, commissioned works, photographs, logos and trademarks belongs to the respective rights holders, as determined by law and applicable agreements. Blue C Art claims rights only in material it owns. Viewing this portfolio does not grant a licence to reproduce, redistribute or commercially exploit protected material; lawful exceptions remain unaffected.</p><h3>Permissions and removal</h3><p>If you are a rights holder, client, property owner or identifiable person and believe content infringes your rights or privacy, please <a href=\"mailto:allartphuket@gmail.com?subject=Copyright%20or%20privacy%20request\">contact Blue C Art</a> with the relevant image or location, the nature of your concern and a way to respond. Requests will be reviewed and appropriate correction, restriction or removal considered. Please do not send unnecessary sensitive information.</p><h3>Third-party mapping</h3><p>Map imagery and data are subject to Esri and its contributors' terms; attribution is displayed on the map. Leaflet is a separate open-source mapping library. External map links are subject to their providers' terms.</p>"
+  },
+  {
+   "id": "removal-requests",
+   "title": "Privacy & Removal Requests",
+   "html": "<p>To request access, correction, deletion or restriction of personal data, or to report an artwork, photograph or copyright concern, please contact Blue C Art.</p><p><strong>Email:</strong> <span style=\"user-select:all;overflow-wrap:anywhere\">allartphuket@gmail.com</span></p><p><strong>Subject:</strong> Portfolio privacy or removal request</p><p><a href=\"mailto:allartphuket@gmail.com?subject=Portfolio%20privacy%20or%20removal%20request\">Open email app</a> · <a href=\"https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=allartphuket%40gmail.com&amp;su=Portfolio%20privacy%20or%20removal%20request\" target=\"_blank\" rel=\"noopener noreferrer\">Compose in Gmail</a></p><p>If neither link opens, copy the email address above into your preferred email service.</p><p><strong>Phone:</strong> <a href=\"tel:+66901707691\">090-170-7691</a> · <strong>LINE:</strong> gak40</p><h3>What to include</h3><ul><li>The relevant artwork, image or location.</li><li>The nature of your concern and the action requested.</li><li>A way for us to respond.</li></ul><p>Please avoid sending unnecessary sensitive information. Requests will be reviewed and appropriate action considered under applicable law.</p>"
+  }
+ ]
+}

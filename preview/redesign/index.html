@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Blue C Art | Thailand mural map</title>
+  <meta name="description" content="Custom murals, wall art and portraits by Blue C Art, Phuket. Explore artwork locations across Thailand on an interactive map.">
+  <meta name="theme-color" content="#092b40">
+
+  <link rel="preload" href="data/content.json" as="fetch" crossorigin>
+  <link rel="preconnect" href="https://server.arcgisonline.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha384-sHL9NAb7lN7rfvG5lfHpm643Xkcjzp4jFvuavGOndn6pjVqS6ny56CAt3nsEVT4H" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+        integrity="sha384-pmjIAcz2bAn0xukfxADbZIb3t8oRT9Sv0rvO+BR5Csr6Dhqq+nZs59P0pPKQJkEV" crossorigin="anonymous">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script defer src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha384-cxOPjt7s7Iz04uaHJceBmS+qpjv2JkIHNVcuOrM+YHwZOmJGBXI00mdUXEq65HTH" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"
+          integrity="sha384-eXVCORTRlv4FUUgS/xmOyr66XBVraen8ATNLMESp92FKXLAMiKkerixTiBvXriZr" crossorigin="anonymous"></script>
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============================================================ header -->
+  <header class="site-header">
+    <a class="brand" href="#/" aria-label="Blue C Art home">
+      <img class="brand__logo" data-bind="logo" alt="" width="44" height="44">
+      <span class="brand__text">
+        <strong data-bind="name">BLUE C ART</strong>
+        <small data-bind="tagline"></small>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Portfolio">
+      <a href="#/" data-route="map">Map</a>
+      <a href="#/home-murals" data-route="home-murals">Home Murals</a>
+      <a href="#/portraits" data-route="portraits">Portraits</a>
+    </nav>
+    <button class="btn btn--sand site-header__cta" type="button" data-open-contact>
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M4 20h4L19 9l-4-4L4 16v4Zm11-15 4 4"/></svg>
+      <span class="label-long">Commission a mural</span><span class="label-short">Contact</span>
+    </button>
+  </header>
+
+  <main id="main">
+    <!-- ======================================================== map view -->
+    <section class="view view--map" data-view="map" aria-labelledby="intro-title">
+      <div class="intro">
+        <p class="eyebrow" data-bind="intro.eyebrow"></p>
+        <h1 id="intro-title" data-bind="intro.title"></h1>
+        <p class="intro__text" data-bind="intro.text"></p>
+        <ul class="stats" aria-label="At a glance"></ul>
+      </div>
+
+      <div class="explorer">
+        <aside class="explorer__panel" aria-label="Artwork locations">
+          <div class="panel-view" data-panel="list">
+            <div class="search">
+              <svg aria-hidden="true" viewBox="0 0 24 24" class="icon search__icon"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+              <input type="search" class="search__input" placeholder="Search venues, areas, addresses" aria-label="Search artwork locations" autocomplete="off">
+            </div>
+            <p class="result-count" aria-live="polite"></p>
+            <ol class="project-list" role="list"></ol>
+            <p class="empty" hidden>No locations match. Try a venue name or an area like “Patong”.</p>
+          </div>
+          <div class="panel-view" data-panel="detail" hidden></div>
+        </aside>
+
+        <div class="explorer__map">
+          <div id="map" role="region" aria-label="Map of artwork locations"></div>
+          <p class="map-fallback" hidden>The map couldn’t load. All locations and their Google Maps links are still in the list.</p>
+          <button class="map-reset" type="button" hidden>
+            <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M3 12a9 9 0 1 0 3-6.7M3 4v5h5"/></svg>
+            Show all
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================== gallery view -->
+    <section class="view view--gallery" data-view="gallery" hidden aria-labelledby="gallery-title">
+      <div class="intro intro--compact">
+        <p class="eyebrow">Gallery</p>
+        <h1 id="gallery-title"></h1>
+        <p class="intro__text gallery-count"></p>
+      </div>
+      <div class="masonry" role="list"></div>
+    </section>
+
+    <p class="load-error" hidden>Sorry, the portfolio couldn’t load. Please refresh the page.</p>
+  </main>
+
+  <!-- ============================================================ footer -->
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div>
+        <strong class="site-footer__name" data-bind="name"></strong>
+        <p class="site-footer__tag" data-bind="footer.tag"></p>
+        <p class="site-footer__contact"></p>
+      </div>
+      <nav class="site-footer__legal" aria-label="Legal information"></nav>
+      <div class="site-footer__notes"></div>
+    </div>
+  </footer>
+
+  <!-- ========================================================== dialogs -->
+  <dialog class="lightbox" aria-label="Photo viewer">
+    <div class="lightbox__stage">
+      <img class="lightbox__img" alt="">
+      <div class="lightbox__spinner" aria-hidden="true"></div>
+    </div>
+    <div class="lightbox__bar">
+      <div class="lightbox__caption">
+        <strong class="lightbox__title"></strong>
+        <span class="lightbox__sub"></span>
+      </div>
+      <span class="lightbox__count" aria-live="polite"></span>
+    </div>
+    <ol class="lightbox__thumbs" role="list"></ol>
+    <button class="lightbox__btn lightbox__prev" type="button" aria-label="Previous photo">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m15 5-7 7 7 7"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__next" type="button" aria-label="Next photo">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m9 5 7 7-7 7"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__close" type="button" aria-label="Close viewer">
+      <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </dialog>
+
+  <dialog class="sheet" id="contact-sheet" aria-labelledby="contact-title">
+    <div class="sheet__head">
+      <div>
+        <p class="eyebrow">Custom murals &amp; portraits</p>
+        <h2 id="contact-title">Commission a mural</h2>
+      </div>
+      <button class="sheet__close" type="button" data-close aria-label="Close">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <p class="sheet__lead"></p>
+    <ul class="contact-list" role="list"></ul>
+  </dialog>
+
+  <dialog class="sheet sheet--legal" id="legal-sheet" aria-labelledby="legal-title">
+    <div class="sheet__head">
+      <h2 id="legal-title"></h2>
+      <button class="sheet__close" type="button" data-close aria-label="Close">
+        <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="prose legal-body"></div>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <noscript><p class="load-error">This portfolio needs JavaScript to show the map and galleries.</p></noscript>
+
+  <!-- ======================================================== templates -->
+  <template id="tpl-project-item">
+    <li class="project-list__item">
+      <a class="project-item">
+        <img class="project-item__thumb" alt="" loading="lazy" decoding="async">
+        <span class="project-item__body">
+          <span class="eyebrow"><span data-slot="number"></span> · <span data-slot="area"></span></span>
+          <strong class="project-item__title" data-slot="title"></strong>
+          <span class="project-item__sub" data-slot="subtitle"></span>
+          <span class="project-item__meta">
+            <span class="chip"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 8"/></svg><span data-slot="count"></span></span>
+            <span class="chip chip--warn" data-slot="approx" hidden>Approx. pin</span>
+          </span>
+        </span>
+      </a>
+    </li>
+  </template>
+
+  <template id="tpl-project-detail">
+    <article class="detail">
+      <div class="detail__nav">
+        <a class="btn btn--ghost detail__back" href="#/">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m15 5-7 7 7 7"/></svg>
+          All locations
+        </a>
+        <span class="detail__step">
+          <a class="icon-btn" data-slot="prev" aria-label="Previous location"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m15 5-7 7 7 7"/></svg></a>
+          <a class="icon-btn" data-slot="next" aria-label="Next location"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="m9 5 7 7-7 7"/></svg></a>
+        </span>
+      </div>
+      <button class="detail__hero" type="button" data-photo="0">
+        <img alt="" decoding="async" fetchpriority="high">
+        <span class="detail__zoom"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg> View photos</span>
+      </button>
+      <div class="detail__body">
+        <p class="eyebrow"><span data-slot="number"></span> · <span data-slot="area"></span></p>
+        <h2 class="detail__title" tabindex="-1" data-slot="title"></h2>
+        <p class="detail__sub" data-slot="subtitle"></p>
+        <ul class="detail__photos" role="list"></ul>
+        <div class="detail__place">
+          <svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <div>
+            <p data-slot="location"></p>
+            <p class="detail__note" data-slot="notes" hidden></p>
+          </div>
+        </div>
+        <div class="detail__links"></div>
+      </div>
+    </article>
+  </template>
+
+  <template id="tpl-tile">
+    <div class="tile" role="listitem">
+      <button class="tile__btn" type="button">
+        <img alt="" loading="lazy" decoding="async">
+        <span class="tile__caption"></span>
+      </button>
+    </div>
+  </template>
+</body>
+</html>
