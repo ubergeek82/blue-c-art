@@ -1,0 +1,94 @@
+# Publishes the site to the gh-pages branch, which GitHub Pages serves.
+#   push to main          -> live site at the root
+#   push to other branch  -> preview at /preview/<branch-name>/
+#   delete a branch       -> its preview is removed
+# gh-pages is rebuilt as a single commit each time so the repo doesn't grow.
+name: Deploy site and branch previews
+
+on:
+  push:
+    branches-ignore: [gh-pages]
+  delete:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.event_name == 'push' || github.event.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the pushed branch
+        if: github.event_name == 'push'
+        uses: actions/checkout@v4
+        with:
+          path: src
+
+      - name: Update gh-pages
+        env:
+          EVENT: ${{ github.event_name }}
+          PUSHED_BRANCH: ${{ github.ref_name }}
+          DELETED_BRANCH: ${{ github.event.ref }}
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PAGES_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+
+          if [ "$EVENT" = delete ]; then branch="$DELETED_BRANCH"; else branch="$PUSHED_BRANCH"; fi
+          # Branch name -> safe folder name, e.g. "Feature/New Map" -> "feature-new-map"
+          slug=$(printf '%s' "$branch" | tr '[:upper:]' '[:lower:]' | sed -E 's/[^a-z0-9._-]+/-/g; s/^-+//; s/-+$//')
+
+          # Start from what's currently published (if anything).
+          git init -q site && cd site
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          old_tree=""
+          if git fetch -q --depth 1 origin gh-pages; then
+            git checkout -q FETCH_HEAD
+            old_tree=$(git rev-parse 'FETCH_HEAD^{tree}')
+          fi
+          git symbolic-ref HEAD refs/heads/deploy  # next commit starts fresh history
+
+          # Repo files that aren't part of the website.
+          excludes=(--exclude=.git --exclude=.github --exclude=tools --exclude=README.md --exclude=.gitignore --exclude=preview)
+
+          if [ "$EVENT" = delete ]; then
+            [ -n "$slug" ] && rm -rf "preview/$slug"
+            echo "Removed preview for '$branch'"
+          elif [ "$branch" = "$DEFAULT_BRANCH" ]; then
+            # Live site at the root; existing previews are left alone.
+            rsync -a --delete "${excludes[@]}" ../src/ ./
+            echo "Live site: $PAGES_URL/"
+          else
+            [ -n "$slug" ] || { echo "Branch name '$branch' can't be used as a folder"; exit 1; }
+            mkdir -p "preview/$slug"
+            rsync -a --delete "${excludes[@]}" ../src/ "preview/$slug/"
+            # Keep previews out of search results.
+            [ -f "preview/$slug/index.html" ] && sed -i '0,/<head>/s//<head><meta name="robots" content="noindex">/' "preview/$slug/index.html"
+            echo "Preview: $PAGES_URL/preview/$slug/"
+          fi
+
+          # List of current previews at /preview/
+          mkdir -p preview
+          {
+            echo '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Blue C Art previews</title></head>'
+            echo '<body style="font:16px/1.6 system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 20px"><h1>Branch previews</h1><ul>'
+            for d in preview/*/; do n=$(basename "$d"); echo "<li><a href=\"$n/\">$n</a></li>"; done
+            echo '</ul><p><a href="../">&larr; Live site</a></p></body></html>'
+          } > preview/index.html
+          touch .nojekyll
+
+          git add -A
+          if [ "$(git write-tree)" = "$old_tree" ]; then
+            echo "Nothing changed; skipping publish."
+            exit 0
+          fi
+          git commit -q -m "Deploy ${branch} (${EVENT})"
+          git push -q --force origin HEAD:gh-pages
